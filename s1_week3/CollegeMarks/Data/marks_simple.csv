@@ -1,0 +1,1167 @@
+student_id,subject,section,total,endterm,midterm,internal,internal_assignment,internal_quiz,internal_attendance,result_status,total_basis,internal_basis,assessment_group
+s_03593acf5c4895c9,C Programming Theory,,91.0,46.0,22.0,23.0,,,,latest_supplied,reported,calculated,c:compiled
+s_0421f83fa7d23406,C Programming Theory,,92.0,49.0,23.5,19.5,,,,latest_supplied,reported,calculated,c:compiled
+s_043d2d1a16ee6502,C Programming Theory,,85.0,41.5,23.0,20.5,,,,latest_supplied,reported,calculated,c:compiled
+s_0523af5dbd363e36,C Programming Theory,,95.0,49.0,23.0,23.0,,,,latest_supplied,reported,calculated,c:compiled
+s_05959c0aa2f8a19f,C Programming Theory,,85.0,45.0,21.5,18.5,,,,latest_supplied,reported,calculated,c:compiled
+s_0a5ca68a6426e025,C Programming Theory,,91.0,45.5,21.5,24.0,,,,latest_supplied,reported,calculated,c:compiled
+s_15dd21c420d37c0e,C Programming Theory,,85.0,44.0,21.5,19.5,,,,latest_supplied,reported,calculated,c:compiled
+s_1c5a68de6e13777c,C Programming Theory,,75.0,39.0,20.0,16.0,,,,latest_supplied,reported,calculated,c:compiled
+s_1feedca319e5f1b7,C Programming Theory,,73.0,38.0,20.5,14.5,,,,latest_supplied,reported,calculated,c:compiled
+s_20cd728b8f99b77a,C Programming Theory,,85.0,45.0,20.0,20.0,,,,latest_supplied,reported,calculated,c:compiled
+s_21f73bbb74512d2f,C Programming Theory,,85.0,44.0,20.5,20.5,,,,latest_supplied,reported,calculated,c:compiled
+s_22372b8cc6f888ee,C Programming Theory,,75.0,46.5,17.5,11.0,,,,latest_supplied,reported,calculated,c:compiled
+s_2af9df25243f7e86,C Programming Theory,,61.0,35.0,11.0,15.0,,,,latest_supplied,reported,calculated,c:compiled
+s_2b949caceb65cedf,C Programming Theory,,82.0,41.0,20.5,20.5,,,,latest_supplied,reported,calculated,c:compiled
+s_2e41b140ba7082a8,C Programming Theory,,54.0,30.5,12.5,11.0,,,,latest_supplied,reported,calculated,c:compiled
+s_30deaede791d67ef,C Programming Theory,,73.0,39.0,16.5,17.5,,,,latest_supplied,reported,calculated,c:compiled
+s_31193e86d617cce7,C Programming Theory,,85.0,48.0,22.5,14.5,,,,latest_supplied,reported,calculated,c:compiled
+s_3198c96c4c71e2e6,C Programming Theory,,81.0,40.5,18.0,22.5,,,,latest_supplied,reported,calculated,c:compiled
+s_34239ab81fd49b95,C Programming Theory,,85.0,45.0,20.0,20.0,,,,latest_supplied,reported,calculated,c:compiled
+s_34abad809ccf8c9c,C Programming Theory,,,,0.0,,,,,latest_supplied,,,c:compiled
+s_36b05c871f3ca48b,C Programming Theory,,91.0,45.0,23.0,23.0,,,,latest_supplied,reported,calculated,c:compiled
+s_3721a7f2dff54036,C Programming Theory,,82.0,44.5,17.5,20.0,,,,latest_supplied,reported,calculated,c:compiled
+s_37c6c406ce3cdada,C Programming Theory,,92.0,49.0,22.0,21.0,,,,latest_supplied,reported,calculated,c:compiled
+s_4044c5e5e70660db,C Programming Theory,,63.0,30.5,17.0,15.5,,,,latest_supplied,reported,calculated,c:compiled
+s_4557362dd1bd6c54,C Programming Theory,,85.0,46.5,21.5,17.0,,,,latest_supplied,reported,calculated,c:compiled
+s_4735e345cd4fc178,C Programming Theory,,83.0,39.5,24.5,19.0,,,,latest_supplied,reported,calculated,c:compiled
+s_47571502b7873dfc,C Programming Theory,,75.0,40.0,19.0,16.0,,,,latest_supplied,reported,calculated,c:compiled
+s_48b95a5dc7745fed,C Programming Theory,,91.0,46.0,24.0,21.0,,,,latest_supplied,reported,calculated,c:compiled
+s_49b643fd8f924e64,C Programming Theory,,85.0,43.5,18.5,23.0,,,,latest_supplied,reported,calculated,c:compiled
+s_4c0d03abb8929642,C Programming Theory,,85.0,48.0,21.0,16.0,,,,latest_supplied,reported,calculated,c:compiled
+s_4c0f43243f196db1,C Programming Theory,,81.0,49.0,17.0,15.0,,,,latest_supplied,reported,calculated,c:compiled
+s_4d6d9db4273ac055,C Programming Theory,,45.0,29.0,10.5,5.5,,,,latest_supplied,reported,calculated,c:compiled
+s_5857555fe65056c1,C Programming Theory,,91.0,46.0,23.5,21.5,,,,latest_supplied,reported,calculated,c:compiled
+s_5bcfee1fa12d4185,C Programming Theory,,72.0,37.0,20.0,15.0,,,,latest_supplied,reported,calculated,c:compiled
+s_75901b671ff0c71c,C Programming Theory,,75.0,41.0,18.0,16.0,,,,latest_supplied,reported,calculated,c:compiled
+s_7744fe42b4d840ce,C Programming Theory,,55.0,28.5,15.0,11.5,,,,latest_supplied,reported,calculated,c:compiled
+s_83e49bb6ab6263e7,C Programming Theory,,71.0,35.5,17.5,18.0,,,,latest_supplied,reported,calculated,c:compiled
+s_8aee5fd921617021,C Programming Theory,,75.0,43.0,19.0,13.0,,,,latest_supplied,reported,calculated,c:compiled
+s_8ff3586525d050d0,C Programming Theory,,63.0,25.0,15.5,22.5,,,,latest_supplied,reported,calculated,c:compiled
+s_91b695c0ef892fd3,C Programming Theory,,91.0,48.0,22.5,20.5,,,,latest_supplied,reported,calculated,c:compiled
+s_92f82d9611281348,C Programming Theory,,85.0,49.0,19.5,16.5,,,,latest_supplied,reported,calculated,c:compiled
+s_96cd3664cc024502,C Programming Theory,,85.0,41.5,23.5,20.0,,,,latest_supplied,reported,calculated,c:compiled
+s_97253be59904e35e,C Programming Theory,,83.0,39.0,24.5,19.5,,,,latest_supplied,reported,calculated,c:compiled
+s_9c5600e17e395942,C Programming Theory,,92.0,48.0,23.0,21.0,,,,latest_supplied,reported,calculated,c:compiled
+s_a049d81f120901d2,C Programming Theory,,81.0,43.5,15.5,22.0,,,,latest_supplied,reported,calculated,c:compiled
+s_abc4fd02018b8c3b,C Programming Theory,,91.0,49.0,21.0,21.0,,,,latest_supplied,reported,calculated,c:compiled
+s_b0fbc26ecbf82ea0,C Programming Theory,,91.0,45.5,23.0,22.5,,,,latest_supplied,reported,calculated,c:compiled
+s_b87e529a4fbd0cc4,C Programming Theory,,91.0,49.0,19.5,22.5,,,,latest_supplied,reported,calculated,c:compiled
+s_b96a69daee6d38ce,C Programming Theory,,81.0,43.5,16.0,21.5,,,,latest_supplied,reported,calculated,c:compiled
+s_ba8fcda7a3d2dbea,C Programming Theory,,91.0,47.0,21.0,23.0,,,,latest_supplied,reported,calculated,c:compiled
+s_bc3cb040662667ec,C Programming Theory,,75.0,42.0,18.5,14.5,,,,latest_supplied,reported,calculated,c:compiled
+s_bc6f611bab49eb1e,C Programming Theory,,91.0,48.0,20.0,23.0,,,,latest_supplied,reported,calculated,c:compiled
+s_bdfa399b00175514,C Programming Theory,,56.0,27.0,14.5,14.5,,,,latest_supplied,reported,calculated,c:compiled
+s_c54dbe455bd8d8cc,C Programming Theory,,65.0,28.5,20.5,16.0,,,,latest_supplied,reported,calculated,c:compiled
+s_ca17228b5bf99034,C Programming Theory,,91.0,46.0,22.0,23.0,,,,latest_supplied,reported,calculated,c:compiled
+s_d37204022281d9ae,C Programming Theory,,91.0,48.0,19.5,23.5,,,,latest_supplied,reported,calculated,c:compiled
+s_dd956cb8cf9c97ed,C Programming Theory,,85.0,44.0,21.5,19.5,,,,latest_supplied,reported,calculated,c:compiled
+s_e19132e48497b24a,C Programming Theory,,82.0,43.0,19.5,19.5,,,,latest_supplied,reported,calculated,c:compiled
+s_e2fedcd01a4fa77c,C Programming Theory,,0.0,,0.0,,,,,latest_supplied,reported,,c:compiled
+s_e6d5ffa649981114,C Programming Theory,,91.0,49.0,22.0,20.0,,,,latest_supplied,reported,calculated,c:compiled
+s_e7fce3619c491510,C Programming Theory,,81.0,43.5,20.0,17.5,,,,latest_supplied,reported,calculated,c:compiled
+s_e85f8340aaee0d7b,C Programming Theory,,91.0,44.5,22.5,24.0,,,,latest_supplied,reported,calculated,c:compiled
+s_f086009c6c433e5a,C Programming Theory,,94.0,49.0,23.5,21.5,,,,latest_supplied,reported,calculated,c:compiled
+s_ff80487cd3631daa,C Programming Theory,,71.0,44.0,10.0,17.0,,,,latest_supplied,reported,calculated,c:compiled
+s_0143132eba80968c,Database Management Systems,A,92.0,49.0,25.0,18.0,8.0,6.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_043d2d1a16ee6502,Database Management Systems,A,64.0,26.0,18.0,20.0,10.0,7.0,3.0,latest_supplied,reported,reported,dbms:2026a-a
+s_0523af5dbd363e36,Database Management Systems,A,87.0,47.0,20.0,20.0,10.0,6.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_08211518d6fa597d,Database Management Systems,A,86.0,45.0,20.0,21.0,10.0,7.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_087cd3e6c81a11ce,Database Management Systems,A,58.0,28.0,11.0,19.0,10.0,9.0,0.0,latest_supplied,reported,reported,dbms:2026a-a
+s_1bb47eebcdeaae87,Database Management Systems,A,0.0,0.0,0.0,0.0,0.0,0.0,0.0,latest_supplied,reported,reported,dbms:2026a-a
+s_1feedca319e5f1b7,Database Management Systems,A,66.0,33.0,17.0,16.0,10.0,3.0,3.0,latest_supplied,reported,reported,dbms:2026a-a
+s_21f73bbb74512d2f,Database Management Systems,A,71.0,39.0,12.0,20.0,10.0,5.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_22372b8cc6f888ee,Database Management Systems,A,81.0,39.0,21.0,21.0,10.0,8.0,3.0,latest_supplied,reported,reported,dbms:2026a-a
+s_2af9df25243f7e86,Database Management Systems,A,76.0,39.0,21.0,16.0,10.0,4.0,2.0,latest_supplied,reported,reported,dbms:2026a-a
+s_2b949caceb65cedf,Database Management Systems,A,81.0,42.0,21.0,18.0,10.0,4.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_2ebc8a3657a57b45,Database Management Systems,A,61.0,40.0,7.0,14.0,10.0,2.0,1.0,latest_supplied,reported,reported,dbms:2026a-a
+s_3198c96c4c71e2e6,Database Management Systems,A,76.0,42.0,15.0,19.0,10.0,5.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_35e234f5aad67c9b,Database Management Systems,A,85.0,40.0,26.0,19.0,10.0,5.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_37c6c406ce3cdada,Database Management Systems,A,87.0,45.0,24.0,18.0,10.0,4.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_382c82a0769caaae,Database Management Systems,A,51.0,25.0,8.0,18.0,10.0,3.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_3f4a31b21812909a,Database Management Systems,A,62.0,37.0,9.0,16.0,10.0,3.0,3.0,latest_supplied,reported,reported,dbms:2026a-a
+s_405812c562462d05,Database Management Systems,A,72.0,28.0,26.0,18.0,10.0,4.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_440a6db72b744bf4,Database Management Systems,A,86.0,45.0,23.0,18.0,10.0,4.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_44adac1c842011df,Database Management Systems,A,72.0,40.0,14.0,18.0,10.0,4.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_4557362dd1bd6c54,Database Management Systems,A,63.0,32.0,13.0,18.0,10.0,5.0,3.0,latest_supplied,reported,reported,dbms:2026a-a
+s_46b3976d655c0787,Database Management Systems,A,22.0,2.0,10.0,10.0,10.0,0.0,0.0,latest_supplied,reported,reported,dbms:2026a-a
+s_4735e345cd4fc178,Database Management Systems,A,71.0,38.0,12.0,21.0,10.0,7.0,3.0,latest_supplied,reported,reported,dbms:2026a-a
+s_48b95a5dc7745fed,Database Management Systems,A,71.0,38.0,14.0,19.0,10.0,4.0,3.0,latest_supplied,reported,reported,dbms:2026a-a
+s_4d6d9db4273ac055,Database Management Systems,A,68.0,31.0,19.0,18.0,10.0,5.0,3.0,latest_supplied,reported,reported,dbms:2026a-a
+s_4dc88d5ad998b92a,Database Management Systems,A,91.0,46.0,22.0,23.0,10.0,7.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_54c5a9f5ee6cf100,Database Management Systems,A,91.0,44.0,25.0,22.0,10.0,6.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_5800a8d3d7055ff6,Database Management Systems,A,81.0,38.0,23.0,20.0,10.0,4.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_5bcfee1fa12d4185,Database Management Systems,A,67.0,34.0,17.0,16.0,10.0,2.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_62a19a55afd5a8fc,Database Management Systems,A,94.0,47.0,26.0,21.0,10.0,7.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_69acbc4f5efbf3cc,Database Management Systems,A,84.0,45.0,22.0,17.0,,4.0,3.0,latest_supplied,reported,reported,dbms:2026a-a
+s_75901b671ff0c71c,Database Management Systems,A,81.0,35.0,26.0,20.0,10.0,6.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_762c1fbbc82abae6,Database Management Systems,A,41.0,14.0,13.0,14.0,10.0,2.0,2.0,latest_supplied,reported,reported,dbms:2026a-a
+s_792b3e94b4479630,Database Management Systems,A,45.0,18.0,5.0,22.0,10.0,8.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_7a0ccb61bbd67f65,Database Management Systems,A,83.0,46.0,19.0,18.0,10.0,6.0,2.0,latest_supplied,reported,reported,dbms:2026a-a
+s_7c46659ca5c0973a,Database Management Systems,A,72.0,43.0,11.0,18.0,10.0,5.0,3.0,latest_supplied,reported,reported,dbms:2026a-a
+s_83e49bb6ab6263e7,Database Management Systems,A,76.0,41.0,16.0,19.0,10.0,6.0,3.0,latest_supplied,reported,reported,dbms:2026a-a
+s_8e7d8c45ba418b9d,Database Management Systems,A,61.0,29.0,10.0,22.0,10.0,6.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_91b695c0ef892fd3,Database Management Systems,A,81.0,36.0,25.0,20.0,10.0,4.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_92f82d9611281348,Database Management Systems,A,81.0,42.0,21.0,18.0,10.0,2.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_94de4eb69058df7c,Database Management Systems,A,51.0,31.0,9.0,11.0,8.0,3.0,0.0,latest_supplied,reported,reported,dbms:2026a-a
+s_96cd3664cc024502,Database Management Systems,A,61.0,32.0,13.0,16.0,10.0,2.0,2.0,latest_supplied,reported,reported,dbms:2026a-a
+s_97253be59904e35e,Database Management Systems,A,88.0,47.0,18.0,23.0,10.0,9.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_9c5600e17e395942,Database Management Systems,A,85.0,46.0,21.0,18.0,10.0,4.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_a049d81f120901d2,Database Management Systems,A,75.0,37.0,17.0,21.0,10.0,7.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_ae72696d4d220d1a,Database Management Systems,A,25.0,21.0,4.0,0.0,0.0,0.0,0.0,latest_supplied,reported,reported,dbms:2026a-a
+s_b0fbc26ecbf82ea0,Database Management Systems,A,94.0,49.0,25.0,20.0,10.0,6.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_b46d8f2aa52181c6,Database Management Systems,A,75.0,37.0,19.0,19.0,10.0,5.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_b87e529a4fbd0cc4,Database Management Systems,A,76.0,35.0,23.0,18.0,10.0,4.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_b96a69daee6d38ce,Database Management Systems,A,71.0,39.0,14.0,18.0,10.0,3.0,3.0,latest_supplied,reported,reported,dbms:2026a-a
+s_b9a8245499ef9e0e,Database Management Systems,A,58.0,23.0,16.0,19.0,10.0,7.0,2.0,latest_supplied,reported,reported,dbms:2026a-a
+s_bc3cb040662667ec,Database Management Systems,A,72.0,37.0,18.0,17.0,10.0,4.0,3.0,latest_supplied,reported,reported,dbms:2026a-a
+s_bc6f611bab49eb1e,Database Management Systems,A,81.0,40.0,20.0,21.0,10.0,5.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_bdfa399b00175514,Database Management Systems,A,71.0,39.0,13.0,19.0,10.0,5.0,3.0,latest_supplied,reported,reported,dbms:2026a-a
+s_bf239cbf19eb4e1a,Database Management Systems,A,72.0,40.0,15.0,17.0,10.0,4.0,3.0,latest_supplied,reported,reported,dbms:2026a-a
+s_bf44ecb179aacd7b,Database Management Systems,A,71.0,42.0,13.0,16.0,10.0,2.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_c0dea1a9c2ff421a,Database Management Systems,A,74.0,39.0,18.0,17.0,10.0,4.0,3.0,latest_supplied,reported,reported,dbms:2026a-a
+s_c54dbe455bd8d8cc,Database Management Systems,A,81.0,35.0,25.0,21.0,10.0,5.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_c696ee2aeb163c70,Database Management Systems,A,91.0,44.0,26.0,21.0,10.0,5.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_cb00835871b791bb,Database Management Systems,A,61.0,27.0,18.0,16.0,10.0,3.0,3.0,latest_supplied,reported,reported,dbms:2026a-a
+s_dc1dedc2170732b5,Database Management Systems,A,4.0,,4.0,0.0,0.0,0.0,0.0,latest_supplied,reported,reported,dbms:2026a-a
+s_e2fedcd01a4fa77c,Database Management Systems,A,0.0,,,,0.0,,0.0,latest_supplied,reported,,dbms:2026a-a
+s_e7fce3619c491510,Database Management Systems,A,61.0,32.0,14.0,15.0,10.0,2.0,3.0,latest_supplied,reported,reported,dbms:2026a-a
+s_e9a3c5304175ee5b,Database Management Systems,A,96.0,49.0,26.0,21.0,10.0,7.0,4.0,latest_supplied,reported,reported,dbms:2026a-a
+s_f057c8a16bf3d475,Database Management Systems,A,73.0,36.0,20.0,17.0,10.0,4.0,3.0,latest_supplied,reported,reported,dbms:2026a-a
+s_fa81a70c3c913d15,Database Management Systems,A,54.0,22.0,15.0,17.0,10.0,5.0,2.0,latest_supplied,reported,reported,dbms:2026a-a
+s_ff80487cd3631daa,Database Management Systems,A,47.0,27.0,7.0,13.0,10.0,2.0,1.0,latest_supplied,reported,reported,dbms:2026a-a
+s_03593acf5c4895c9,Database Management Systems,B,82.0,40.0,22.0,20.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_0421f83fa7d23406,Database Management Systems,B,75.0,36.0,17.0,22.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_05959c0aa2f8a19f,Database Management Systems,B,86.0,42.0,23.0,21.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_0a5ca68a6426e025,Database Management Systems,B,76.0,35.0,21.0,20.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_12640f7b4b7f00e6,Database Management Systems,B,73.0,35.0,19.0,19.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_15dd21c420d37c0e,Database Management Systems,B,81.0,39.0,22.0,20.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_1c5a68de6e13777c,Database Management Systems,B,75.0,37.0,17.0,21.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_20cd728b8f99b77a,Database Management Systems,B,81.0,38.0,22.0,21.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_28a9e43c6d229064,Database Management Systems,B,91.0,45.0,24.0,22.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_2a07ced74570f1ff,Database Management Systems,B,65.0,30.0,17.0,18.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_2ca10fd9fe35c0c9,Database Management Systems,B,77.0,37.0,20.0,20.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_2d7e57d79074fec1,Database Management Systems,B,81.0,36.0,23.0,22.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_2e41b140ba7082a8,Database Management Systems,B,73.0,34.0,18.0,21.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_30deaede791d67ef,Database Management Systems,B,81.0,40.0,21.0,20.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_31193e86d617cce7,Database Management Systems,B,78.0,35.0,21.0,22.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_34239ab81fd49b95,Database Management Systems,B,74.0,37.0,18.0,19.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_34abad809ccf8c9c,Database Management Systems,B,71.0,36.0,14.0,21.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_3538e026a53bb2e9,Database Management Systems,B,71.0,32.0,18.0,21.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_36b05c871f3ca48b,Database Management Systems,B,83.0,42.0,23.0,18.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_3721a7f2dff54036,Database Management Systems,B,71.0,34.0,16.0,21.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_4044c5e5e70660db,Database Management Systems,B,81.0,40.0,20.0,21.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_424bfc11c18122f1,Database Management Systems,B,74.0,34.0,19.0,21.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_43a84be778f8d7cc,Database Management Systems,B,75.0,36.0,20.0,19.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_47571502b7873dfc,Database Management Systems,B,77.0,35.0,21.0,21.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_49b643fd8f924e64,Database Management Systems,B,77.0,39.0,20.0,18.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_4c0d03abb8929642,Database Management Systems,B,71.0,31.0,20.0,20.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_4c0f43243f196db1,Database Management Systems,B,71.0,36.0,17.0,18.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_51174c3e1dee2504,Database Management Systems,B,41.0,15.0,12.0,14.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_5857555fe65056c1,Database Management Systems,B,81.0,38.0,21.0,22.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_593a021df5b8063a,Database Management Systems,B,44.0,21.0,2.0,21.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_71ff0267d6a78493,Database Management Systems,B,24.0,7.0,6.0,11.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_7744fe42b4d840ce,Database Management Systems,B,56.0,24.0,13.0,19.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_7832778562a34601,Database Management Systems,B,85.0,39.0,24.0,22.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_7eb586e11613cbea,Database Management Systems,B,74.0,34.0,21.0,19.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_81a3d91b7cf2d46c,Database Management Systems,B,82.0,38.0,22.0,22.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_81b72b1f3d6085ae,Database Management Systems,B,72.0,32.0,22.0,18.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_8513bd0faa396ff2,Database Management Systems,B,67.0,32.0,18.0,17.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_8a2fd579e4aa953a,Database Management Systems,B,43.0,9.0,14.0,20.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_8aee5fd921617021,Database Management Systems,B,77.0,39.0,19.0,19.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_8ff3586525d050d0,Database Management Systems,B,71.0,33.0,18.0,20.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_94b22a621c16efab,Database Management Systems,B,76.0,38.0,17.0,21.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_959f61b3949d41bf,Database Management Systems,B,76.0,36.0,19.0,21.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_96ec521c3ef1b9a1,Database Management Systems,B,91.0,45.0,24.0,22.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_a37ceb6a17954777,Database Management Systems,B,73.0,30.0,22.0,21.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_aba0d93c435d212f,Database Management Systems,B,91.0,43.0,24.0,24.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_abc4fd02018b8c3b,Database Management Systems,B,87.0,41.0,24.0,22.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_b038bc3c8917d71e,Database Management Systems,B,83.0,39.0,22.0,22.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_b53497086997b48a,Database Management Systems,B,73.0,37.0,17.0,19.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_ba8fcda7a3d2dbea,Database Management Systems,B,87.0,42.0,23.0,22.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_bc5b72c08dd95507,Database Management Systems,B,73.0,34.0,18.0,21.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_c14befc1d6192f06,Database Management Systems,B,77.0,35.0,22.0,20.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_c3019f4375cf9a9d,Database Management Systems,B,83.0,38.0,23.0,22.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_c9915a02804e8467,Database Management Systems,B,83.0,42.0,22.0,19.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_ca17228b5bf99034,Database Management Systems,B,73.0,34.0,17.0,22.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_ce844b765afb31cc,Database Management Systems,B,77.0,36.0,21.0,20.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_d37204022281d9ae,Database Management Systems,B,81.0,40.0,20.0,21.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_dd956cb8cf9c97ed,Database Management Systems,B,91.0,44.0,25.0,22.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_e19132e48497b24a,Database Management Systems,B,77.0,39.0,19.0,19.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_e668f6648d409013,Database Management Systems,B,72.0,37.0,17.0,18.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_e6d5ffa649981114,Database Management Systems,B,77.0,35.0,22.0,20.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_e85f8340aaee0d7b,Database Management Systems,B,87.0,43.0,24.0,20.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_efead01e4fc4a17f,Database Management Systems,B,57.0,26.0,11.0,20.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_f086009c6c433e5a,Database Management Systems,B,77.0,34.0,22.0,21.0,,,,latest_supplied,reported,reported,dbms:2026a-b
+s_0143132eba80968c,Database Management Systems Lab,A,93.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_043d2d1a16ee6502,Database Management Systems Lab,A,92.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_0523af5dbd363e36,Database Management Systems Lab,A,97.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_08211518d6fa597d,Database Management Systems Lab,A,96.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_087cd3e6c81a11ce,Database Management Systems Lab,A,71.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_1bb47eebcdeaae87,Database Management Systems Lab,A,0.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_1feedca319e5f1b7,Database Management Systems Lab,A,86.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_21f73bbb74512d2f,Database Management Systems Lab,A,94.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_22372b8cc6f888ee,Database Management Systems Lab,A,88.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_2af9df25243f7e86,Database Management Systems Lab,A,84.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_2b949caceb65cedf,Database Management Systems Lab,A,96.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_2ebc8a3657a57b45,Database Management Systems Lab,A,74.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_3198c96c4c71e2e6,Database Management Systems Lab,A,77.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_35e234f5aad67c9b,Database Management Systems Lab,A,100.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_37c6c406ce3cdada,Database Management Systems Lab,A,97.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_382c82a0769caaae,Database Management Systems Lab,A,85.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_3f4a31b21812909a,Database Management Systems Lab,A,83.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_405812c562462d05,Database Management Systems Lab,A,95.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_440a6db72b744bf4,Database Management Systems Lab,A,92.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_44adac1c842011df,Database Management Systems Lab,A,91.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_4557362dd1bd6c54,Database Management Systems Lab,A,87.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_46b3976d655c0787,Database Management Systems Lab,A,68.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_4735e345cd4fc178,Database Management Systems Lab,A,87.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_48b95a5dc7745fed,Database Management Systems Lab,A,91.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_4d6d9db4273ac055,Database Management Systems Lab,A,72.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_4dc88d5ad998b92a,Database Management Systems Lab,A,97.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_54c5a9f5ee6cf100,Database Management Systems Lab,A,100.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_5800a8d3d7055ff6,Database Management Systems Lab,A,91.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_5bcfee1fa12d4185,Database Management Systems Lab,A,81.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_62a19a55afd5a8fc,Database Management Systems Lab,A,98.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_69acbc4f5efbf3cc,Database Management Systems Lab,A,86.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_75901b671ff0c71c,Database Management Systems Lab,A,91.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_762c1fbbc82abae6,Database Management Systems Lab,A,71.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_792b3e94b4479630,Database Management Systems Lab,A,86.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_7a0ccb61bbd67f65,Database Management Systems Lab,A,91.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_7c46659ca5c0973a,Database Management Systems Lab,A,96.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_83e49bb6ab6263e7,Database Management Systems Lab,A,87.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_8e7d8c45ba418b9d,Database Management Systems Lab,A,91.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_91b695c0ef892fd3,Database Management Systems Lab,A,92.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_92f82d9611281348,Database Management Systems Lab,A,85.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_94de4eb69058df7c,Database Management Systems Lab,A,85.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_96cd3664cc024502,Database Management Systems Lab,A,85.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_97253be59904e35e,Database Management Systems Lab,A,91.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_9c5600e17e395942,Database Management Systems Lab,A,96.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_a049d81f120901d2,Database Management Systems Lab,A,92.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_ae72696d4d220d1a,Database Management Systems Lab,A,65.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_b0fbc26ecbf82ea0,Database Management Systems Lab,A,94.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_b46d8f2aa52181c6,Database Management Systems Lab,A,98.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_b87e529a4fbd0cc4,Database Management Systems Lab,A,94.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_b96a69daee6d38ce,Database Management Systems Lab,A,91.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_b9a8245499ef9e0e,Database Management Systems Lab,A,80.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_bc3cb040662667ec,Database Management Systems Lab,A,91.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_bc6f611bab49eb1e,Database Management Systems Lab,A,96.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_bdfa399b00175514,Database Management Systems Lab,A,88.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_bf239cbf19eb4e1a,Database Management Systems Lab,A,76.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_bf44ecb179aacd7b,Database Management Systems Lab,A,91.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_c0dea1a9c2ff421a,Database Management Systems Lab,A,88.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_c54dbe455bd8d8cc,Database Management Systems Lab,A,85.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_c696ee2aeb163c70,Database Management Systems Lab,A,95.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_cb00835871b791bb,Database Management Systems Lab,A,86.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_dc1dedc2170732b5,Database Management Systems Lab,A,0.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_e2fedcd01a4fa77c,Database Management Systems Lab,A,0.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_e7fce3619c491510,Database Management Systems Lab,A,88.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_e9a3c5304175ee5b,Database Management Systems Lab,A,100.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_f057c8a16bf3d475,Database Management Systems Lab,A,81.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_fa81a70c3c913d15,Database Management Systems Lab,A,85.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_ff80487cd3631daa,Database Management Systems Lab,A,73.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-a
+s_03593acf5c4895c9,Database Management Systems Lab,B,92.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_0421f83fa7d23406,Database Management Systems Lab,B,87.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_05959c0aa2f8a19f,Database Management Systems Lab,B,85.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_0a5ca68a6426e025,Database Management Systems Lab,B,87.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_12640f7b4b7f00e6,Database Management Systems Lab,B,91.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_15dd21c420d37c0e,Database Management Systems Lab,B,87.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_1c5a68de6e13777c,Database Management Systems Lab,B,87.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_20cd728b8f99b77a,Database Management Systems Lab,B,87.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_28a9e43c6d229064,Database Management Systems Lab,B,92.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_2a07ced74570f1ff,Database Management Systems Lab,B,67.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_2ca10fd9fe35c0c9,Database Management Systems Lab,B,75.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_2d7e57d79074fec1,Database Management Systems Lab,B,82.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_2e41b140ba7082a8,Database Management Systems Lab,B,85.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_30deaede791d67ef,Database Management Systems Lab,B,65.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_31193e86d617cce7,Database Management Systems Lab,B,87.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_34239ab81fd49b95,Database Management Systems Lab,B,87.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_34abad809ccf8c9c,Database Management Systems Lab,B,87.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_3538e026a53bb2e9,Database Management Systems Lab,B,67.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_36b05c871f3ca48b,Database Management Systems Lab,B,86.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_3721a7f2dff54036,Database Management Systems Lab,B,87.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_4044c5e5e70660db,Database Management Systems Lab,B,87.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_424bfc11c18122f1,Database Management Systems Lab,B,87.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_43a84be778f8d7cc,Database Management Systems Lab,B,81.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_47571502b7873dfc,Database Management Systems Lab,B,87.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_49b643fd8f924e64,Database Management Systems Lab,B,87.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_4c0d03abb8929642,Database Management Systems Lab,B,75.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_4c0f43243f196db1,Database Management Systems Lab,B,86.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_51174c3e1dee2504,Database Management Systems Lab,B,77.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_5857555fe65056c1,Database Management Systems Lab,B,91.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_593a021df5b8063a,Database Management Systems Lab,B,65.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_71ff0267d6a78493,Database Management Systems Lab,B,56.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_7744fe42b4d840ce,Database Management Systems Lab,B,87.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_7832778562a34601,Database Management Systems Lab,B,86.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_7eb586e11613cbea,Database Management Systems Lab,B,86.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_81a3d91b7cf2d46c,Database Management Systems Lab,B,82.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_81b72b1f3d6085ae,Database Management Systems Lab,B,72.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_8513bd0faa396ff2,Database Management Systems Lab,B,67.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_8a2fd579e4aa953a,Database Management Systems Lab,B,61.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_8aee5fd921617021,Database Management Systems Lab,B,83.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_8ff3586525d050d0,Database Management Systems Lab,B,87.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_94b22a621c16efab,Database Management Systems Lab,B,81.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_959f61b3949d41bf,Database Management Systems Lab,B,84.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_96ec521c3ef1b9a1,Database Management Systems Lab,B,87.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_a37ceb6a17954777,Database Management Systems Lab,B,91.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_aba0d93c435d212f,Database Management Systems Lab,B,77.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_abc4fd02018b8c3b,Database Management Systems Lab,B,91.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_b038bc3c8917d71e,Database Management Systems Lab,B,77.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_b53497086997b48a,Database Management Systems Lab,B,76.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_ba8fcda7a3d2dbea,Database Management Systems Lab,B,91.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_bc5b72c08dd95507,Database Management Systems Lab,B,85.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_c14befc1d6192f06,Database Management Systems Lab,B,91.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_c3019f4375cf9a9d,Database Management Systems Lab,B,86.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_c9915a02804e8467,Database Management Systems Lab,B,77.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_ca17228b5bf99034,Database Management Systems Lab,B,87.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_ce844b765afb31cc,Database Management Systems Lab,B,77.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_d37204022281d9ae,Database Management Systems Lab,B,92.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_dd956cb8cf9c97ed,Database Management Systems Lab,B,91.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_e19132e48497b24a,Database Management Systems Lab,B,83.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_e668f6648d409013,Database Management Systems Lab,B,77.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_e6d5ffa649981114,Database Management Systems Lab,B,87.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_e85f8340aaee0d7b,Database Management Systems Lab,B,86.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_efead01e4fc4a17f,Database Management Systems Lab,B,63.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_f086009c6c433e5a,Database Management Systems Lab,B,87.0,,,,,,,latest_supplied,reported,,dbms_lab:2026a-b
+s_03593acf5c4895c9,Discrete Mathematics,B,,,,,,5.0,,latest_supplied,,,dm:2026a-b
+s_0421f83fa7d23406,Discrete Mathematics,B,,,,,,7.0,,latest_supplied,,,dm:2026a-b
+s_05959c0aa2f8a19f,Discrete Mathematics,B,,,,,,7.0,,latest_supplied,,,dm:2026a-b
+s_0a5ca68a6426e025,Discrete Mathematics,B,,,,,,8.0,,latest_supplied,,,dm:2026a-b
+s_12640f7b4b7f00e6,Discrete Mathematics,B,,,,,,3.0,,latest_supplied,,,dm:2026a-b
+s_15dd21c420d37c0e,Discrete Mathematics,B,,,,,,6.0,,latest_supplied,,,dm:2026a-b
+s_1c5a68de6e13777c,Discrete Mathematics,B,,,,,,7.0,,latest_supplied,,,dm:2026a-b
+s_20cd728b8f99b77a,Discrete Mathematics,B,,,,,,5.0,,latest_supplied,,,dm:2026a-b
+s_28a9e43c6d229064,Discrete Mathematics,B,,,,,,7.0,,latest_supplied,,,dm:2026a-b
+s_2a07ced74570f1ff,Discrete Mathematics,B,,,,,,8.0,,latest_supplied,,,dm:2026a-b
+s_2ca10fd9fe35c0c9,Discrete Mathematics,B,,,,,,4.0,,latest_supplied,,,dm:2026a-b
+s_2d7e57d79074fec1,Discrete Mathematics,B,,,,,,6.0,,latest_supplied,,,dm:2026a-b
+s_2e41b140ba7082a8,Discrete Mathematics,B,,,,,,4.0,,latest_supplied,,,dm:2026a-b
+s_30deaede791d67ef,Discrete Mathematics,B,,,,,,7.0,,latest_supplied,,,dm:2026a-b
+s_31193e86d617cce7,Discrete Mathematics,B,,,,,,4.0,,latest_supplied,,,dm:2026a-b
+s_34239ab81fd49b95,Discrete Mathematics,B,,,,,,8.0,,latest_supplied,,,dm:2026a-b
+s_34abad809ccf8c9c,Discrete Mathematics,B,,,,,,8.0,,latest_supplied,,,dm:2026a-b
+s_3538e026a53bb2e9,Discrete Mathematics,B,,,,,,8.0,,latest_supplied,,,dm:2026a-b
+s_36b05c871f3ca48b,Discrete Mathematics,B,,,,,,5.0,,latest_supplied,,,dm:2026a-b
+s_3721a7f2dff54036,Discrete Mathematics,B,,,,,,8.0,,latest_supplied,,,dm:2026a-b
+s_4044c5e5e70660db,Discrete Mathematics,B,,,,,,8.0,,latest_supplied,,,dm:2026a-b
+s_424bfc11c18122f1,Discrete Mathematics,B,,,,,,6.0,,latest_supplied,,,dm:2026a-b
+s_43a84be778f8d7cc,Discrete Mathematics,B,,,,,,4.0,,latest_supplied,,,dm:2026a-b
+s_47571502b7873dfc,Discrete Mathematics,B,,,,,,8.0,,latest_supplied,,,dm:2026a-b
+s_49b643fd8f924e64,Discrete Mathematics,B,,,,,,7.0,,latest_supplied,,,dm:2026a-b
+s_4c0d03abb8929642,Discrete Mathematics,B,,,,,,5.0,,latest_supplied,,,dm:2026a-b
+s_4c0f43243f196db1,Discrete Mathematics,B,,,,,,7.0,,latest_supplied,,,dm:2026a-b
+s_51174c3e1dee2504,Discrete Mathematics,B,,,,,,6.0,,latest_supplied,,,dm:2026a-b
+s_5857555fe65056c1,Discrete Mathematics,B,,,,,,6.0,,latest_supplied,,,dm:2026a-b
+s_593a021df5b8063a,Discrete Mathematics,B,,,,,,8.0,,latest_supplied,,,dm:2026a-b
+s_71ff0267d6a78493,Discrete Mathematics,B,,,,,,6.0,,latest_supplied,,,dm:2026a-b
+s_7744fe42b4d840ce,Discrete Mathematics,B,,,,,,7.0,,latest_supplied,,,dm:2026a-b
+s_7832778562a34601,Discrete Mathematics,B,,,,,,8.0,,latest_supplied,,,dm:2026a-b
+s_7eb586e11613cbea,Discrete Mathematics,B,,,,,,4.0,,latest_supplied,,,dm:2026a-b
+s_81a3d91b7cf2d46c,Discrete Mathematics,B,,,,,,7.0,,latest_supplied,,,dm:2026a-b
+s_81b72b1f3d6085ae,Discrete Mathematics,B,,,,,,8.0,,latest_supplied,,,dm:2026a-b
+s_8513bd0faa396ff2,Discrete Mathematics,B,,,,,,5.0,,latest_supplied,,,dm:2026a-b
+s_8a2fd579e4aa953a,Discrete Mathematics,B,,,,,,8.0,,latest_supplied,,,dm:2026a-b
+s_8aee5fd921617021,Discrete Mathematics,B,,,,,,7.0,,latest_supplied,,,dm:2026a-b
+s_8ff3586525d050d0,Discrete Mathematics,B,,,,,,8.0,,latest_supplied,,,dm:2026a-b
+s_94b22a621c16efab,Discrete Mathematics,B,,,,,,8.0,,latest_supplied,,,dm:2026a-b
+s_959f61b3949d41bf,Discrete Mathematics,B,,,,,,4.0,,latest_supplied,,,dm:2026a-b
+s_96ec521c3ef1b9a1,Discrete Mathematics,B,,,,,,3.0,,latest_supplied,,,dm:2026a-b
+s_a37ceb6a17954777,Discrete Mathematics,B,,,,,,8.0,,latest_supplied,,,dm:2026a-b
+s_aba0d93c435d212f,Discrete Mathematics,B,,,,,,7.0,,latest_supplied,,,dm:2026a-b
+s_abc4fd02018b8c3b,Discrete Mathematics,B,,,,,,7.0,,latest_supplied,,,dm:2026a-b
+s_b038bc3c8917d71e,Discrete Mathematics,B,,,,,,4.0,,latest_supplied,,,dm:2026a-b
+s_b53497086997b48a,Discrete Mathematics,B,,,,,,4.0,,latest_supplied,,,dm:2026a-b
+s_ba8fcda7a3d2dbea,Discrete Mathematics,B,,,,,,7.0,,latest_supplied,,,dm:2026a-b
+s_bc5b72c08dd95507,Discrete Mathematics,B,,,,,,7.0,,latest_supplied,,,dm:2026a-b
+s_c14befc1d6192f06,Discrete Mathematics,B,,,,,,6.0,,latest_supplied,,,dm:2026a-b
+s_c3019f4375cf9a9d,Discrete Mathematics,B,,,,,,8.0,,latest_supplied,,,dm:2026a-b
+s_c9915a02804e8467,Discrete Mathematics,B,,,,,,6.0,,latest_supplied,,,dm:2026a-b
+s_ca17228b5bf99034,Discrete Mathematics,B,,,,,,6.0,,latest_supplied,,,dm:2026a-b
+s_ce844b765afb31cc,Discrete Mathematics,B,,,,,,7.0,,latest_supplied,,,dm:2026a-b
+s_d37204022281d9ae,Discrete Mathematics,B,,,,,,8.0,,latest_supplied,,,dm:2026a-b
+s_dd956cb8cf9c97ed,Discrete Mathematics,B,,,,,,8.0,,latest_supplied,,,dm:2026a-b
+s_e19132e48497b24a,Discrete Mathematics,B,,,,,,6.0,,latest_supplied,,,dm:2026a-b
+s_e668f6648d409013,Discrete Mathematics,B,,,,,,8.0,,latest_supplied,,,dm:2026a-b
+s_e6d5ffa649981114,Discrete Mathematics,B,,,,,,7.0,,latest_supplied,,,dm:2026a-b
+s_e85f8340aaee0d7b,Discrete Mathematics,B,,,,,,6.0,,latest_supplied,,,dm:2026a-b
+s_efead01e4fc4a17f,Discrete Mathematics,B,,,,,,6.0,,latest_supplied,,,dm:2026a-b
+s_f086009c6c433e5a,Discrete Mathematics,B,,,,,,8.0,,latest_supplied,,,dm:2026a-b
+s_0143132eba80968c,Electronic Devices and Circuits,A,76.5,33.0,24.0,19.5,,,,draft,reported,reported,edc:2026a-a
+s_043d2d1a16ee6502,Electronic Devices and Circuits,A,46.0,17.5,11.0,17.5,,,,draft,reported,reported,edc:2026a-a
+s_0523af5dbd363e36,Electronic Devices and Circuits,A,81.0,37.5,23.0,20.5,,,,draft,reported,reported,edc:2026a-a
+s_08211518d6fa597d,Electronic Devices and Circuits,A,62.5,31.0,14.0,17.5,,,,draft,reported,reported,edc:2026a-a
+s_087cd3e6c81a11ce,Electronic Devices and Circuits,A,40.5,14.0,10.5,16.0,,,,draft,reported,reported,edc:2026a-a
+s_1bb47eebcdeaae87,Electronic Devices and Circuits,A,1.5,0.0,0.0,1.5,,,,draft,reported,reported,edc:2026a-a
+s_1feedca319e5f1b7,Electronic Devices and Circuits,A,65.0,31.0,16.0,18.0,,,,draft,reported,reported,edc:2026a-a
+s_21f73bbb74512d2f,Electronic Devices and Circuits,A,47.5,21.0,12.0,14.5,,,,draft,reported,reported,edc:2026a-a
+s_22372b8cc6f888ee,Electronic Devices and Circuits,A,51.0,19.0,15.0,17.0,,,,draft,reported,reported,edc:2026a-a
+s_2af9df25243f7e86,Electronic Devices and Circuits,A,41.5,14.0,12.0,15.5,,,,draft,reported,reported,edc:2026a-a
+s_2b949caceb65cedf,Electronic Devices and Circuits,A,71.0,36.5,14.0,20.5,,,,draft,reported,reported,edc:2026a-a
+s_2ebc8a3657a57b45,Electronic Devices and Circuits,A,51.0,27.0,7.0,17.0,,,,draft,reported,reported,edc:2026a-a
+s_3198c96c4c71e2e6,Electronic Devices and Circuits,A,41.0,20.0,5.5,15.5,,,,draft,reported,reported,edc:2026a-a
+s_35e234f5aad67c9b,Electronic Devices and Circuits,A,87.0,43.0,23.0,21.0,,,,draft,reported,reported,edc:2026a-a
+s_37c6c406ce3cdada,Electronic Devices and Circuits,A,52.0,22.0,13.0,17.0,,,,draft,reported,reported,edc:2026a-a
+s_382c82a0769caaae,Electronic Devices and Circuits,A,43.5,16.0,11.0,16.5,,,,draft,reported,reported,edc:2026a-a
+s_3f4a31b21812909a,Electronic Devices and Circuits,A,48.0,18.0,12.0,18.0,,,,draft,reported,reported,edc:2026a-a
+s_405812c562462d05,Electronic Devices and Circuits,A,56.0,24.0,12.0,20.0,,,,draft,reported,reported,edc:2026a-a
+s_440a6db72b744bf4,Electronic Devices and Circuits,A,73.5,39.0,15.0,19.5,,,,draft,reported,reported,edc:2026a-a
+s_44adac1c842011df,Electronic Devices and Circuits,A,62.5,35.0,13.0,14.5,,,,draft,reported,reported,edc:2026a-a
+s_4557362dd1bd6c54,Electronic Devices and Circuits,A,51.0,23.0,10.0,18.0,,,,draft,reported,reported,edc:2026a-a
+s_46b3976d655c0787,Electronic Devices and Circuits,A,28.0,14.0,2.0,12.0,,,,draft,reported,reported,edc:2026a-a
+s_4735e345cd4fc178,Electronic Devices and Circuits,A,64.0,24.0,19.5,20.5,,,,draft,reported,reported,edc:2026a-a
+s_48b95a5dc7745fed,Electronic Devices and Circuits,A,40.5,14.0,12.5,14.0,,,,draft,reported,reported,edc:2026a-a
+s_4d6d9db4273ac055,Electronic Devices and Circuits,A,51.5,19.0,13.5,19.0,,,,draft,reported,reported,edc:2026a-a
+s_4dc88d5ad998b92a,Electronic Devices and Circuits,A,75.0,38.0,18.0,19.0,,,,draft,reported,reported,edc:2026a-a
+s_54c5a9f5ee6cf100,Electronic Devices and Circuits,A,64.0,29.5,13.0,21.5,,,,draft,reported,reported,edc:2026a-a
+s_5800a8d3d7055ff6,Electronic Devices and Circuits,A,55.5,19.5,17.5,18.5,,,,draft,reported,reported,edc:2026a-a
+s_5bcfee1fa12d4185,Electronic Devices and Circuits,A,52.0,18.0,15.0,19.0,,,,draft,reported,reported,edc:2026a-a
+s_62a19a55afd5a8fc,Electronic Devices and Circuits,A,72.5,38.0,17.5,17.0,,,,draft,reported,reported,edc:2026a-a
+s_69acbc4f5efbf3cc,Electronic Devices and Circuits,A,64.5,32.5,15.0,17.0,,,,draft,reported,reported,edc:2026a-a
+s_75901b671ff0c71c,Electronic Devices and Circuits,A,61.0,27.0,17.0,17.0,,,,draft,reported,reported,edc:2026a-a
+s_762c1fbbc82abae6,Electronic Devices and Circuits,A,54.0,27.5,11.0,15.5,,,,draft,reported,reported,edc:2026a-a
+s_792b3e94b4479630,Electronic Devices and Circuits,A,32.0,6.0,10.0,16.0,,,,draft,reported,reported,edc:2026a-a
+s_7a0ccb61bbd67f65,Electronic Devices and Circuits,A,65.0,30.0,16.0,19.0,,,,draft,reported,reported,edc:2026a-a
+s_7c46659ca5c0973a,Electronic Devices and Circuits,A,64.0,35.5,13.0,15.5,,,,draft,reported,reported,edc:2026a-a
+s_83e49bb6ab6263e7,Electronic Devices and Circuits,A,40.0,17.0,3.0,20.0,,,,draft,reported,reported,edc:2026a-a
+s_8e7d8c45ba418b9d,Electronic Devices and Circuits,A,40.0,15.0,10.0,15.0,,,,draft,reported,reported,edc:2026a-a
+s_91b695c0ef892fd3,Electronic Devices and Circuits,A,56.5,24.0,15.0,17.5,,,,draft,reported,reported,edc:2026a-a
+s_92f82d9611281348,Electronic Devices and Circuits,A,57.5,23.5,17.0,17.0,,,,draft,reported,reported,edc:2026a-a
+s_94de4eb69058df7c,Electronic Devices and Circuits,A,42.0,17.0,13.0,12.0,,,,draft,reported,reported,edc:2026a-a
+s_96cd3664cc024502,Electronic Devices and Circuits,A,46.0,18.0,11.5,16.5,,,,draft,reported,reported,edc:2026a-a
+s_97253be59904e35e,Electronic Devices and Circuits,A,85.5,42.5,24.0,19.0,,,,draft,reported,reported,edc:2026a-a
+s_9c5600e17e395942,Electronic Devices and Circuits,A,71.5,36.0,18.0,17.5,,,,draft,reported,reported,edc:2026a-a
+s_a049d81f120901d2,Electronic Devices and Circuits,A,61.0,23.5,16.0,21.5,,,,draft,reported,reported,edc:2026a-a
+s_ae72696d4d220d1a,Electronic Devices and Circuits,A,15.5,6.0,5.0,4.5,,,,draft,reported,reported,edc:2026a-a
+s_b0fbc26ecbf82ea0,Electronic Devices and Circuits,A,73.5,33.0,21.0,19.5,,,,draft,reported,reported,edc:2026a-a
+s_b46d8f2aa52181c6,Electronic Devices and Circuits,A,55.0,22.0,14.0,19.0,,,,draft,reported,reported,edc:2026a-a
+s_b87e529a4fbd0cc4,Electronic Devices and Circuits,A,71.0,36.0,12.0,23.0,,,,draft,reported,reported,edc:2026a-a
+s_b96a69daee6d38ce,Electronic Devices and Circuits,A,64.5,28.0,18.0,18.5,,,,draft,reported,reported,edc:2026a-a
+s_b9a8245499ef9e0e,Electronic Devices and Circuits,A,26.5,4.0,7.0,15.5,,,,draft,reported,reported,edc:2026a-a
+s_bc3cb040662667ec,Electronic Devices and Circuits,A,47.5,16.0,13.0,18.5,,,,draft,reported,reported,edc:2026a-a
+s_bc6f611bab49eb1e,Electronic Devices and Circuits,A,82.5,41.5,22.0,19.0,,,,draft,reported,reported,edc:2026a-a
+s_bdfa399b00175514,Electronic Devices and Circuits,A,40.5,17.0,6.0,17.5,,,,draft,reported,reported,edc:2026a-a
+s_bf239cbf19eb4e1a,Electronic Devices and Circuits,A,65.0,34.0,14.0,17.0,,,,draft,reported,reported,edc:2026a-a
+s_bf44ecb179aacd7b,Electronic Devices and Circuits,A,54.0,18.0,17.5,18.5,,,,draft,reported,reported,edc:2026a-a
+s_c0dea1a9c2ff421a,Electronic Devices and Circuits,A,51.0,20.0,12.5,18.5,,,,draft,reported,reported,edc:2026a-a
+s_c54dbe455bd8d8cc,Electronic Devices and Circuits,A,46.0,8.0,20.0,18.0,,,,draft,reported,reported,edc:2026a-a
+s_c696ee2aeb163c70,Electronic Devices and Circuits,A,75.5,37.5,19.0,19.0,,,,draft,reported,reported,edc:2026a-a
+s_cb00835871b791bb,Electronic Devices and Circuits,A,57.0,24.5,14.0,18.5,,,,draft,reported,reported,edc:2026a-a
+s_dc1dedc2170732b5,Electronic Devices and Circuits,A,4.0,0.0,4.0,0.0,,,,draft,reported,reported,edc:2026a-a
+s_e2fedcd01a4fa77c,Electronic Devices and Circuits,A,0.0,0.0,0.0,0.0,,,,draft,reported,reported,edc:2026a-a
+s_e7fce3619c491510,Electronic Devices and Circuits,A,51.0,17.0,17.5,16.5,,,,draft,reported,reported,edc:2026a-a
+s_e9a3c5304175ee5b,Electronic Devices and Circuits,A,76.5,40.0,19.0,17.5,,,,draft,reported,reported,edc:2026a-a
+s_f057c8a16bf3d475,Electronic Devices and Circuits,A,61.5,23.0,21.0,17.5,,,,draft,reported,reported,edc:2026a-a
+s_fa81a70c3c913d15,Electronic Devices and Circuits,A,54.0,30.0,4.0,20.0,,,,draft,reported,reported,edc:2026a-a
+s_ff80487cd3631daa,Electronic Devices and Circuits,A,48.0,19.5,10.5,18.0,,,,draft,reported,reported,edc:2026a-a
+s_03593acf5c4895c9,Electronic Devices and Circuits,B,82.0,37.0,23.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_0421f83fa7d23406,Electronic Devices and Circuits,B,81.0,38.0,21.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_05959c0aa2f8a19f,Electronic Devices and Circuits,B,76.0,35.0,20.0,21.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_0a5ca68a6426e025,Electronic Devices and Circuits,B,62.0,22.0,18.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_12640f7b4b7f00e6,Electronic Devices and Circuits,B,61.0,24.0,15.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_15dd21c420d37c0e,Electronic Devices and Circuits,B,64.0,29.0,12.0,23.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_1c5a68de6e13777c,Electronic Devices and Circuits,B,77.0,37.0,18.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_20cd728b8f99b77a,Electronic Devices and Circuits,B,71.0,31.0,17.0,23.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_28a9e43c6d229064,Electronic Devices and Circuits,B,81.0,35.0,24.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_2a07ced74570f1ff,Electronic Devices and Circuits,B,57.0,27.0,11.0,19.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_2ca10fd9fe35c0c9,Electronic Devices and Circuits,B,57.0,25.0,11.0,21.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_2d7e57d79074fec1,Electronic Devices and Circuits,B,84.0,41.0,20.0,23.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_2e41b140ba7082a8,Electronic Devices and Circuits,B,51.0,25.0,4.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_30deaede791d67ef,Electronic Devices and Circuits,B,51.0,14.0,14.0,23.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_31193e86d617cce7,Electronic Devices and Circuits,B,66.0,25.0,18.0,23.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_34239ab81fd49b95,Electronic Devices and Circuits,B,63.0,26.0,15.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_34abad809ccf8c9c,Electronic Devices and Circuits,B,71.0,33.0,16.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_3538e026a53bb2e9,Electronic Devices and Circuits,B,52.0,22.0,8.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_36b05c871f3ca48b,Electronic Devices and Circuits,B,76.0,33.0,21.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_3721a7f2dff54036,Electronic Devices and Circuits,B,65.0,27.0,16.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_4044c5e5e70660db,Electronic Devices and Circuits,B,71.0,32.0,15.0,24.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_424bfc11c18122f1,Electronic Devices and Circuits,B,73.0,29.0,22.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_43a84be778f8d7cc,Electronic Devices and Circuits,B,54.0,17.0,15.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_47571502b7873dfc,Electronic Devices and Circuits,B,65.0,20.0,23.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_49b643fd8f924e64,Electronic Devices and Circuits,B,71.0,30.0,19.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_4c0d03abb8929642,Electronic Devices and Circuits,B,65.0,24.0,20.0,21.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_4c0f43243f196db1,Electronic Devices and Circuits,B,72.0,37.0,13.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_51174c3e1dee2504,Electronic Devices and Circuits,B,28.0,8.0,5.0,15.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_5857555fe65056c1,Electronic Devices and Circuits,B,91.0,44.0,24.0,23.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_593a021df5b8063a,Electronic Devices and Circuits,B,61.0,32.0,11.0,18.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_71ff0267d6a78493,Electronic Devices and Circuits,B,28.0,4.0,1.0,23.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_7744fe42b4d840ce,Electronic Devices and Circuits,B,61.0,23.0,16.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_7832778562a34601,Electronic Devices and Circuits,B,71.0,32.0,17.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_7eb586e11613cbea,Electronic Devices and Circuits,B,61.0,21.0,17.0,23.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_81a3d91b7cf2d46c,Electronic Devices and Circuits,B,61.0,25.0,13.0,23.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_81b72b1f3d6085ae,Electronic Devices and Circuits,B,71.0,28.0,20.0,23.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_8513bd0faa396ff2,Electronic Devices and Circuits,B,71.0,30.0,18.0,23.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_8a2fd579e4aa953a,Electronic Devices and Circuits,B,76.0,41.0,13.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_8aee5fd921617021,Electronic Devices and Circuits,B,63.0,26.0,15.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_8ff3586525d050d0,Electronic Devices and Circuits,B,55.0,21.0,11.0,23.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_94b22a621c16efab,Electronic Devices and Circuits,B,61.0,17.0,21.0,23.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_959f61b3949d41bf,Electronic Devices and Circuits,B,64.0,26.0,16.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_96ec521c3ef1b9a1,Electronic Devices and Circuits,B,61.0,27.0,12.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_a37ceb6a17954777,Electronic Devices and Circuits,B,61.0,25.0,14.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_aba0d93c435d212f,Electronic Devices and Circuits,B,46.0,20.0,6.0,20.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_abc4fd02018b8c3b,Electronic Devices and Circuits,B,81.0,38.0,21.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_b038bc3c8917d71e,Electronic Devices and Circuits,B,66.0,31.0,13.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_b53497086997b48a,Electronic Devices and Circuits,B,71.0,31.0,16.0,24.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_ba8fcda7a3d2dbea,Electronic Devices and Circuits,B,71.0,34.0,14.0,23.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_bc5b72c08dd95507,Electronic Devices and Circuits,B,66.0,31.0,13.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_c14befc1d6192f06,Electronic Devices and Circuits,B,72.0,30.0,20.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_c3019f4375cf9a9d,Electronic Devices and Circuits,B,81.0,35.0,23.0,23.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_c9915a02804e8467,Electronic Devices and Circuits,B,66.0,27.0,17.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_ca17228b5bf99034,Electronic Devices and Circuits,B,52.0,16.0,14.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_ce844b765afb31cc,Electronic Devices and Circuits,B,72.0,30.0,20.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_d37204022281d9ae,Electronic Devices and Circuits,B,74.0,33.0,19.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_dd956cb8cf9c97ed,Electronic Devices and Circuits,B,71.0,35.0,14.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_e19132e48497b24a,Electronic Devices and Circuits,B,56.0,20.0,14.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_e668f6648d409013,Electronic Devices and Circuits,B,41.0,11.0,12.0,18.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_e6d5ffa649981114,Electronic Devices and Circuits,B,46.0,13.0,12.0,21.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_e85f8340aaee0d7b,Electronic Devices and Circuits,B,65.0,25.0,19.0,21.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_efead01e4fc4a17f,Electronic Devices and Circuits,B,41.0,10.0,9.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_f086009c6c433e5a,Electronic Devices and Circuits,B,72.0,31.0,19.0,22.0,,,,latest_supplied,reported,reported,edc:2026a-b
+s_0143132eba80968c,Entrepreneurship Development,A,,,26.0,21.0,,,,latest_supplied,,reported,ed:2026a-a
+s_02bfa20e3affd901,Entrepreneurship Development,A,,,23.0,,,,,latest_supplied,,,ed:2026a-a
+s_043d2d1a16ee6502,Entrepreneurship Development,A,,,22.0,21.0,,,,latest_supplied,,reported,ed:2026a-a
+s_0523af5dbd363e36,Entrepreneurship Development,A,,,24.0,20.0,,,,latest_supplied,,reported,ed:2026a-a
+s_08211518d6fa597d,Entrepreneurship Development,A,,,24.0,21.0,,,,latest_supplied,,reported,ed:2026a-a
+s_087cd3e6c81a11ce,Entrepreneurship Development,A,,,26.0,14.0,,,,latest_supplied,,reported,ed:2026a-a
+s_1bb47eebcdeaae87,Entrepreneurship Development,A,,,0.0,12.0,,,,latest_supplied,,reported,ed:2026a-a
+s_1feedca319e5f1b7,Entrepreneurship Development,A,,,24.0,20.0,,,,latest_supplied,,reported,ed:2026a-a
+s_21f73bbb74512d2f,Entrepreneurship Development,A,,,25.0,21.0,,,,latest_supplied,,reported,ed:2026a-a
+s_22372b8cc6f888ee,Entrepreneurship Development,A,,,26.0,21.0,,,,latest_supplied,,reported,ed:2026a-a
+s_2af9df25243f7e86,Entrepreneurship Development,A,,,26.0,20.0,,,,latest_supplied,,reported,ed:2026a-a
+s_2b949caceb65cedf,Entrepreneurship Development,A,,,25.0,24.0,,,,latest_supplied,,reported,ed:2026a-a
+s_2ebc8a3657a57b45,Entrepreneurship Development,A,,,24.0,21.0,,,,latest_supplied,,reported,ed:2026a-a
+s_3198c96c4c71e2e6,Entrepreneurship Development,A,,,22.0,21.0,,,,latest_supplied,,reported,ed:2026a-a
+s_35e234f5aad67c9b,Entrepreneurship Development,A,,,23.0,22.0,,,,latest_supplied,,reported,ed:2026a-a
+s_37c6c406ce3cdada,Entrepreneurship Development,A,,,24.0,20.0,,,,latest_supplied,,reported,ed:2026a-a
+s_382c82a0769caaae,Entrepreneurship Development,A,,,22.0,21.0,,,,latest_supplied,,reported,ed:2026a-a
+s_3f4a31b21812909a,Entrepreneurship Development,A,,,24.0,22.0,,,,latest_supplied,,reported,ed:2026a-a
+s_405812c562462d05,Entrepreneurship Development,A,,,26.0,23.0,,,,latest_supplied,,reported,ed:2026a-a
+s_440a6db72b744bf4,Entrepreneurship Development,A,,,24.0,24.0,,,,latest_supplied,,reported,ed:2026a-a
+s_44adac1c842011df,Entrepreneurship Development,A,,,25.0,21.0,,,,latest_supplied,,reported,ed:2026a-a
+s_4557362dd1bd6c54,Entrepreneurship Development,A,,,24.0,21.0,,,,latest_supplied,,reported,ed:2026a-a
+s_46b3976d655c0787,Entrepreneurship Development,A,,,22.0,14.0,,,,latest_supplied,,reported,ed:2026a-a
+s_4735e345cd4fc178,Entrepreneurship Development,A,,,26.0,22.0,,,,latest_supplied,,reported,ed:2026a-a
+s_48b95a5dc7745fed,Entrepreneurship Development,A,,,24.0,20.0,,,,latest_supplied,,reported,ed:2026a-a
+s_4d6d9db4273ac055,Entrepreneurship Development,A,,,25.0,22.0,,,,latest_supplied,,reported,ed:2026a-a
+s_4dc88d5ad998b92a,Entrepreneurship Development,A,,,26.0,24.0,,,,latest_supplied,,reported,ed:2026a-a
+s_54c5a9f5ee6cf100,Entrepreneurship Development,A,,,25.0,21.0,,,,latest_supplied,,reported,ed:2026a-a
+s_5800a8d3d7055ff6,Entrepreneurship Development,A,,,25.0,21.0,,,,latest_supplied,,reported,ed:2026a-a
+s_5bcfee1fa12d4185,Entrepreneurship Development,A,,,20.0,20.0,,,,latest_supplied,,reported,ed:2026a-a
+s_62a19a55afd5a8fc,Entrepreneurship Development,A,,,22.0,22.0,,,,latest_supplied,,reported,ed:2026a-a
+s_69acbc4f5efbf3cc,Entrepreneurship Development,A,,,26.0,21.0,,,,latest_supplied,,reported,ed:2026a-a
+s_75901b671ff0c71c,Entrepreneurship Development,A,,,20.0,21.0,,,,latest_supplied,,reported,ed:2026a-a
+s_762c1fbbc82abae6,Entrepreneurship Development,A,,,23.0,21.0,,,,latest_supplied,,reported,ed:2026a-a
+s_792b3e94b4479630,Entrepreneurship Development,A,,,22.0,15.0,,,,latest_supplied,,reported,ed:2026a-a
+s_7a0ccb61bbd67f65,Entrepreneurship Development,A,,,25.0,14.0,,,,latest_supplied,,reported,ed:2026a-a
+s_7c46659ca5c0973a,Entrepreneurship Development,A,,,23.0,18.0,,,,latest_supplied,,reported,ed:2026a-a
+s_83e49bb6ab6263e7,Entrepreneurship Development,A,,,25.0,20.0,,,,latest_supplied,,reported,ed:2026a-a
+s_8e7d8c45ba418b9d,Entrepreneurship Development,A,,,24.0,21.0,,,,latest_supplied,,reported,ed:2026a-a
+s_91b695c0ef892fd3,Entrepreneurship Development,A,,,24.0,23.0,,,,latest_supplied,,reported,ed:2026a-a
+s_92f82d9611281348,Entrepreneurship Development,A,,,25.0,20.0,,,,latest_supplied,,reported,ed:2026a-a
+s_94de4eb69058df7c,Entrepreneurship Development,A,,,25.0,14.0,,,,latest_supplied,,reported,ed:2026a-a
+s_96cd3664cc024502,Entrepreneurship Development,A,,,21.0,20.0,,,,latest_supplied,,reported,ed:2026a-a
+s_97253be59904e35e,Entrepreneurship Development,A,,,25.0,20.0,,,,latest_supplied,,reported,ed:2026a-a
+s_9c5600e17e395942,Entrepreneurship Development,A,,,24.0,22.0,,,,latest_supplied,,reported,ed:2026a-a
+s_a049d81f120901d2,Entrepreneurship Development,A,,,22.0,19.0,,,,latest_supplied,,reported,ed:2026a-a
+s_ae72696d4d220d1a,Entrepreneurship Development,A,,,24.0,12.0,,,,latest_supplied,,reported,ed:2026a-a
+s_b0fbc26ecbf82ea0,Entrepreneurship Development,A,,,26.0,24.0,,,,latest_supplied,,reported,ed:2026a-a
+s_b46d8f2aa52181c6,Entrepreneurship Development,A,,,25.0,22.0,,,,latest_supplied,,reported,ed:2026a-a
+s_b87e529a4fbd0cc4,Entrepreneurship Development,A,,,21.0,22.0,,,,latest_supplied,,reported,ed:2026a-a
+s_b96a69daee6d38ce,Entrepreneurship Development,A,,,24.0,21.0,,,,latest_supplied,,reported,ed:2026a-a
+s_b9a8245499ef9e0e,Entrepreneurship Development,A,,,20.0,11.0,,,,latest_supplied,,reported,ed:2026a-a
+s_bc3cb040662667ec,Entrepreneurship Development,A,,,25.0,20.0,,,,latest_supplied,,reported,ed:2026a-a
+s_bc6f611bab49eb1e,Entrepreneurship Development,A,,,25.0,22.0,,,,latest_supplied,,reported,ed:2026a-a
+s_bdfa399b00175514,Entrepreneurship Development,A,,,21.0,20.0,,,,latest_supplied,,reported,ed:2026a-a
+s_bf239cbf19eb4e1a,Entrepreneurship Development,A,,,22.0,14.0,,,,latest_supplied,,reported,ed:2026a-a
+s_bf44ecb179aacd7b,Entrepreneurship Development,A,,,23.0,24.0,,,,latest_supplied,,reported,ed:2026a-a
+s_c0dea1a9c2ff421a,Entrepreneurship Development,A,,,22.0,23.0,,,,latest_supplied,,reported,ed:2026a-a
+s_c54dbe455bd8d8cc,Entrepreneurship Development,A,,,23.0,22.0,,,,latest_supplied,,reported,ed:2026a-a
+s_c696ee2aeb163c70,Entrepreneurship Development,A,,,25.0,20.0,,,,latest_supplied,,reported,ed:2026a-a
+s_cb00835871b791bb,Entrepreneurship Development,A,,,23.0,20.0,,,,latest_supplied,,reported,ed:2026a-a
+s_dc1dedc2170732b5,Entrepreneurship Development,A,,,23.0,0.0,,,,latest_supplied,,reported,ed:2026a-a
+s_e2fedcd01a4fa77c,Entrepreneurship Development,A,,,,,,,,latest_supplied,,,ed:2026a-a
+s_e7fce3619c491510,Entrepreneurship Development,A,,,22.0,20.0,,,,latest_supplied,,reported,ed:2026a-a
+s_e9a3c5304175ee5b,Entrepreneurship Development,A,,,26.0,22.0,,,,latest_supplied,,reported,ed:2026a-a
+s_f057c8a16bf3d475,Entrepreneurship Development,A,,,22.0,21.0,,,,latest_supplied,,reported,ed:2026a-a
+s_fa81a70c3c913d15,Entrepreneurship Development,A,,,22.0,14.0,,,,latest_supplied,,reported,ed:2026a-a
+s_ff80487cd3631daa,Entrepreneurship Development,A,,,20.0,19.0,,,,latest_supplied,,reported,ed:2026a-a
+s_03593acf5c4895c9,Entrepreneurship Development,B,,,22.0,22.0,,,,latest_supplied,,reported,ed:2026a-b
+s_0421f83fa7d23406,Entrepreneurship Development,B,,,26.0,24.0,,,,latest_supplied,,reported,ed:2026a-b
+s_05959c0aa2f8a19f,Entrepreneurship Development,B,,,25.0,21.0,,,,latest_supplied,,reported,ed:2026a-b
+s_0a5ca68a6426e025,Entrepreneurship Development,B,,,24.0,22.0,,,,latest_supplied,,reported,ed:2026a-b
+s_0ea01e3d24c62b62,Entrepreneurship Development,B,,,,,,,,latest_supplied,,,ed:2026a-b
+s_12640f7b4b7f00e6,Entrepreneurship Development,B,,,21.0,20.0,,,,latest_supplied,,reported,ed:2026a-b
+s_15dd21c420d37c0e,Entrepreneurship Development,B,,,23.0,19.0,,,,latest_supplied,,reported,ed:2026a-b
+s_1c5a68de6e13777c,Entrepreneurship Development,B,,,23.0,23.0,,,,latest_supplied,,reported,ed:2026a-b
+s_20cd728b8f99b77a,Entrepreneurship Development,B,,,25.0,23.0,,,,latest_supplied,,reported,ed:2026a-b
+s_28a9e43c6d229064,Entrepreneurship Development,B,,,26.0,22.0,,,,latest_supplied,,reported,ed:2026a-b
+s_2a07ced74570f1ff,Entrepreneurship Development,B,,,20.0,20.0,,,,latest_supplied,,reported,ed:2026a-b
+s_2ca10fd9fe35c0c9,Entrepreneurship Development,B,,,25.0,23.0,,,,latest_supplied,,reported,ed:2026a-b
+s_2d7e57d79074fec1,Entrepreneurship Development,B,,,22.0,21.0,,,,latest_supplied,,reported,ed:2026a-b
+s_2e41b140ba7082a8,Entrepreneurship Development,B,,,25.0,22.0,,,,latest_supplied,,reported,ed:2026a-b
+s_30deaede791d67ef,Entrepreneurship Development,B,,,20.0,21.0,,,,latest_supplied,,reported,ed:2026a-b
+s_31193e86d617cce7,Entrepreneurship Development,B,,,22.0,21.0,,,,latest_supplied,,reported,ed:2026a-b
+s_34239ab81fd49b95,Entrepreneurship Development,B,,,24.0,21.0,,,,latest_supplied,,reported,ed:2026a-b
+s_34abad809ccf8c9c,Entrepreneurship Development,B,,,19.0,21.0,,,,latest_supplied,,reported,ed:2026a-b
+s_3538e026a53bb2e9,Entrepreneurship Development,B,,,18.0,19.0,,,,latest_supplied,,reported,ed:2026a-b
+s_36b05c871f3ca48b,Entrepreneurship Development,B,,,24.0,21.0,,,,latest_supplied,,reported,ed:2026a-b
+s_3721a7f2dff54036,Entrepreneurship Development,B,,,24.0,22.0,,,,latest_supplied,,reported,ed:2026a-b
+s_4044c5e5e70660db,Entrepreneurship Development,B,,,24.0,20.0,,,,latest_supplied,,reported,ed:2026a-b
+s_424bfc11c18122f1,Entrepreneurship Development,B,,,25.0,21.0,,,,latest_supplied,,reported,ed:2026a-b
+s_43a84be778f8d7cc,Entrepreneurship Development,B,,,22.0,20.0,,,,latest_supplied,,reported,ed:2026a-b
+s_47571502b7873dfc,Entrepreneurship Development,B,,,24.0,20.0,,,,latest_supplied,,reported,ed:2026a-b
+s_49b643fd8f924e64,Entrepreneurship Development,B,,,20.0,22.0,,,,latest_supplied,,reported,ed:2026a-b
+s_4c0d03abb8929642,Entrepreneurship Development,B,,,23.0,17.0,,,,latest_supplied,,reported,ed:2026a-b
+s_4c0f43243f196db1,Entrepreneurship Development,B,,,21.0,22.0,,,,latest_supplied,,reported,ed:2026a-b
+s_51174c3e1dee2504,Entrepreneurship Development,B,,,22.0,21.0,,,,latest_supplied,,reported,ed:2026a-b
+s_5857555fe65056c1,Entrepreneurship Development,B,,,22.0,23.0,,,,latest_supplied,,reported,ed:2026a-b
+s_593a021df5b8063a,Entrepreneurship Development,B,,,22.0,16.0,,,,latest_supplied,,reported,ed:2026a-b
+s_5c03098e60fcd58f,Entrepreneurship Development,B,,,,,,,,latest_supplied,,,ed:2026a-b
+s_71ff0267d6a78493,Entrepreneurship Development,B,,,20.0,19.0,,,,latest_supplied,,reported,ed:2026a-b
+s_7744fe42b4d840ce,Entrepreneurship Development,B,,,20.0,20.0,,,,latest_supplied,,reported,ed:2026a-b
+s_7832778562a34601,Entrepreneurship Development,B,,,24.0,23.0,,,,latest_supplied,,reported,ed:2026a-b
+s_7eb586e11613cbea,Entrepreneurship Development,B,,,24.0,20.0,,,,latest_supplied,,reported,ed:2026a-b
+s_81a3d91b7cf2d46c,Entrepreneurship Development,B,,,24.0,22.0,,,,latest_supplied,,reported,ed:2026a-b
+s_81b72b1f3d6085ae,Entrepreneurship Development,B,,,22.0,20.0,,,,latest_supplied,,reported,ed:2026a-b
+s_8513bd0faa396ff2,Entrepreneurship Development,B,,,25.0,19.0,,,,latest_supplied,,reported,ed:2026a-b
+s_8a2fd579e4aa953a,Entrepreneurship Development,B,,,25.0,21.0,,,,latest_supplied,,reported,ed:2026a-b
+s_8aee5fd921617021,Entrepreneurship Development,B,,,23.0,22.0,,,,latest_supplied,,reported,ed:2026a-b
+s_8ff3586525d050d0,Entrepreneurship Development,B,,,22.0,19.0,,,,latest_supplied,,reported,ed:2026a-b
+s_94b22a621c16efab,Entrepreneurship Development,B,,,24.0,22.0,,,,latest_supplied,,reported,ed:2026a-b
+s_959f61b3949d41bf,Entrepreneurship Development,B,,,25.0,22.0,,,,latest_supplied,,reported,ed:2026a-b
+s_96ec521c3ef1b9a1,Entrepreneurship Development,B,,,25.0,22.0,,,,latest_supplied,,reported,ed:2026a-b
+s_a37ceb6a17954777,Entrepreneurship Development,B,,,25.0,21.0,,,,latest_supplied,,reported,ed:2026a-b
+s_aba0d93c435d212f,Entrepreneurship Development,B,,,23.0,20.0,,,,latest_supplied,,reported,ed:2026a-b
+s_abc4fd02018b8c3b,Entrepreneurship Development,B,,,23.0,23.0,,,,latest_supplied,,reported,ed:2026a-b
+s_b038bc3c8917d71e,Entrepreneurship Development,B,,,22.0,21.0,,,,latest_supplied,,reported,ed:2026a-b
+s_b53497086997b48a,Entrepreneurship Development,B,,,22.0,20.0,,,,latest_supplied,,reported,ed:2026a-b
+s_ba8fcda7a3d2dbea,Entrepreneurship Development,B,,,22.0,20.0,,,,latest_supplied,,reported,ed:2026a-b
+s_bc5b72c08dd95507,Entrepreneurship Development,B,,,25.0,20.0,,,,latest_supplied,,reported,ed:2026a-b
+s_c14befc1d6192f06,Entrepreneurship Development,B,,,23.0,20.0,,,,latest_supplied,,reported,ed:2026a-b
+s_c3019f4375cf9a9d,Entrepreneurship Development,B,,,23.0,22.0,,,,latest_supplied,,reported,ed:2026a-b
+s_c9915a02804e8467,Entrepreneurship Development,B,,,24.0,20.0,,,,latest_supplied,,reported,ed:2026a-b
+s_ca17228b5bf99034,Entrepreneurship Development,B,,,19.0,23.0,,,,latest_supplied,,reported,ed:2026a-b
+s_ce844b765afb31cc,Entrepreneurship Development,B,,,24.0,23.0,,,,latest_supplied,,reported,ed:2026a-b
+s_d37204022281d9ae,Entrepreneurship Development,B,,,24.0,21.0,,,,latest_supplied,,reported,ed:2026a-b
+s_dd956cb8cf9c97ed,Entrepreneurship Development,B,,,25.0,23.0,,,,latest_supplied,,reported,ed:2026a-b
+s_e19132e48497b24a,Entrepreneurship Development,B,,,25.0,20.0,,,,latest_supplied,,reported,ed:2026a-b
+s_e668f6648d409013,Entrepreneurship Development,B,,,22.0,19.0,,,,latest_supplied,,reported,ed:2026a-b
+s_e6d5ffa649981114,Entrepreneurship Development,B,,,23.0,20.0,,,,latest_supplied,,reported,ed:2026a-b
+s_e85f8340aaee0d7b,Entrepreneurship Development,B,,,25.0,20.0,,,,latest_supplied,,reported,ed:2026a-b
+s_ef38a226c6bd410e,Entrepreneurship Development,B,,,,,,,,latest_supplied,,,ed:2026a-b
+s_efead01e4fc4a17f,Entrepreneurship Development,B,,,22.0,21.0,,,,latest_supplied,,reported,ed:2026a-b
+s_f086009c6c433e5a,Entrepreneurship Development,B,,,21.0,23.0,,,,latest_supplied,,reported,ed:2026a-b
+s_0416c64a66efed53,Mathematics,,,39.0,,,,,,latest_supplied,,,math:2026-photo
+s_07c0a4a76a193874,Mathematics,,,42.0,,,,,,latest_supplied,,,math:2026-photo
+s_08ae5b08dfe6e5bd,Mathematics,,,32.0,,,,,,latest_supplied,,,math:2026-photo
+s_0a5aa8360a7f2b94,Mathematics,,,40.0,,,,,,latest_supplied,,,math:2026-photo
+s_0b4bfa4f3718fbf5,Mathematics,,,42.0,,,,,,latest_supplied,,,math:2026-photo
+s_0c762512d60d90c1,Mathematics,,,39.0,,,,,,latest_supplied,,,math:2026-photo
+s_0d2eed781f92f007,Mathematics,,,44.0,,,,,,latest_supplied,,,math:2026-photo
+s_1134fa2334c195ef,Mathematics,,,42.0,,,,,,latest_supplied,,,math:2026-photo
+s_1341edbb1ebab321,Mathematics,,,44.0,,,,,,latest_supplied,,,math:2026-photo
+s_14b3cf6105e19905,Mathematics,,,38.0,,,,,,latest_supplied,,,math:2026-photo
+s_16e56bdf765d532b,Mathematics,,,41.0,,,,,,latest_supplied,,,math:2026-photo
+s_16f8ad479cb3c285,Mathematics,,,36.0,,,,,,latest_supplied,,,math:2026-photo
+s_18f61b3e207f12b8,Mathematics,,,46.0,,,,,,latest_supplied,,,math:2026-photo
+s_1e76e721bb197d8d,Mathematics,,,41.0,,,,,,latest_supplied,,,math:2026-photo
+s_24189237f9218784,Mathematics,,,42.0,,,,,,latest_supplied,,,math:2026-photo
+s_2551db2d9538fe04,Mathematics,,,41.0,,,,,,latest_supplied,,,math:2026-photo
+s_25fb8e784942dd15,Mathematics,,,42.0,,,,,,latest_supplied,,,math:2026-photo
+s_26dab00671c6abbf,Mathematics,,,43.0,,,,,,latest_supplied,,,math:2026-photo
+s_275037c913df4599,Mathematics,,,36.0,,,,,,latest_supplied,,,math:2026-photo
+s_2b4c574deb2c1fd3,Mathematics,,,44.0,,,,,,latest_supplied,,,math:2026-photo
+s_2b557675373673a8,Mathematics,,,43.0,,,,,,latest_supplied,,,math:2026-photo
+s_2c792df79b78d2f5,Mathematics,,,31.0,,,,,,latest_supplied,,,math:2026-photo
+s_3108fbce3c280854,Mathematics,,,39.0,,,,,,latest_supplied,,,math:2026-photo
+s_31c87a35aba20be9,Mathematics,,,34.0,,,,,,latest_supplied,,,math:2026-photo
+s_38264ec52d0fb8e0,Mathematics,,,39.0,,,,,,latest_supplied,,,math:2026-photo
+s_3924bd9d5fd46fd9,Mathematics,,,42.0,,,,,,latest_supplied,,,math:2026-photo
+s_3adbd113580c9b00,Mathematics,,,32.0,,,,,,latest_supplied,,,math:2026-photo
+s_3e6ea1f168654b5a,Mathematics,,,42.0,,,,,,latest_supplied,,,math:2026-photo
+s_420f61080433d65a,Mathematics,,,42.0,,,,,,latest_supplied,,,math:2026-photo
+s_425a6727e596dc70,Mathematics,,,40.0,,,,,,latest_supplied,,,math:2026-photo
+s_44d1800d220a3ddb,Mathematics,,,39.0,,,,,,latest_supplied,,,math:2026-photo
+s_47a02a8c1bc1b208,Mathematics,,,31.0,,,,,,latest_supplied,,,math:2026-photo
+s_498bc81fc70ea5ff,Mathematics,,,39.0,,,,,,latest_supplied,,,math:2026-photo
+s_528c6b1bca44b1ca,Mathematics,,,39.0,,,,,,latest_supplied,,,math:2026-photo
+s_5334d6fe5947ee55,Mathematics,,,39.0,,,,,,latest_supplied,,,math:2026-photo
+s_539cee4ed92b99d7,Mathematics,,,42.0,,,,,,latest_supplied,,,math:2026-photo
+s_53e1fdeba70728de,Mathematics,,,42.0,,,,,,latest_supplied,,,math:2026-photo
+s_542058e38fadba1b,Mathematics,,,45.0,,,,,,latest_supplied,,,math:2026-photo
+s_56af9de2df9e9e5a,Mathematics,,,45.0,,,,,,latest_supplied,,,math:2026-photo
+s_5c8b5416d1535df0,Mathematics,,,42.0,,,,,,latest_supplied,,,math:2026-photo
+s_5e7d33c3ee6626e5,Mathematics,,,33.0,,,,,,latest_supplied,,,math:2026-photo
+s_60fc0677b5b82e38,Mathematics,,,32.0,,,,,,latest_supplied,,,math:2026-photo
+s_62091a6742e80f40,Mathematics,,,39.0,,,,,,latest_supplied,,,math:2026-photo
+s_62a42deda0bb4c9a,Mathematics,,,45.0,,,,,,latest_supplied,,,math:2026-photo
+s_6890a791aff36b2b,Mathematics,,,34.0,,,,,,latest_supplied,,,math:2026-photo
+s_695a79c7f7116b9b,Mathematics,,,37.0,,,,,,latest_supplied,,,math:2026-photo
+s_69b304be36458c60,Mathematics,,,34.0,,,,,,latest_supplied,,,math:2026-photo
+s_6a926d0e1488778b,Mathematics,,,37.0,,,,,,latest_supplied,,,math:2026-photo
+s_6e3426cdeb937191,Mathematics,,,39.0,,,,,,latest_supplied,,,math:2026-photo
+s_721ad32b782ee8d1,Mathematics,,,37.0,,,,,,latest_supplied,,,math:2026-photo
+s_72d021dda97f7106,Mathematics,,,42.0,,,,,,latest_supplied,,,math:2026-photo
+s_7484a927e60c3067,Mathematics,,,39.0,,,,,,latest_supplied,,,math:2026-photo
+s_771aec71a415e2ba,Mathematics,,,43.0,,,,,,latest_supplied,,,math:2026-photo
+s_788baed88e938f8f,Mathematics,,,31.0,,,,,,latest_supplied,,,math:2026-photo
+s_7ce449c11d40d26a,Mathematics,,,40.0,,,,,,latest_supplied,,,math:2026-photo
+s_818a792b2246b8ce,Mathematics,,,39.0,,,,,,latest_supplied,,,math:2026-photo
+s_81aaf434191fba37,Mathematics,,,36.0,,,,,,latest_supplied,,,math:2026-photo
+s_82892fb3a3a091d5,Mathematics,,,37.0,,,,,,latest_supplied,,,math:2026-photo
+s_8593489d3a1858cc,Mathematics,,,40.0,,,,,,latest_supplied,,,math:2026-photo
+s_87221284c0d8eed6,Mathematics,,,38.0,,,,,,latest_supplied,,,math:2026-photo
+s_879cba4b47aae400,Mathematics,,,40.0,,,,,,latest_supplied,,,math:2026-photo
+s_89b7257ac4e3371e,Mathematics,,,40.0,,,,,,latest_supplied,,,math:2026-photo
+s_9046e06b0fb725d8,Mathematics,,,41.0,,,,,,latest_supplied,,,math:2026-photo
+s_91effa7f9a085bfd,Mathematics,,,42.0,,,,,,latest_supplied,,,math:2026-photo
+s_9356107ce87fbd72,Mathematics,,,38.0,,,,,,latest_supplied,,,math:2026-photo
+s_965aa75b437bf28a,Mathematics,,,25.0,,,,,,latest_supplied,,,math:2026-photo
+s_967f17862268d335,Mathematics,,,35.0,,,,,,latest_supplied,,,math:2026-photo
+s_97ce4f41b6c40d8e,Mathematics,,,39.0,,,,,,latest_supplied,,,math:2026-photo
+s_9825d2711c7bc0b9,Mathematics,,,37.0,,,,,,latest_supplied,,,math:2026-photo
+s_98d3d4c961b87a8c,Mathematics,,,37.0,,,,,,latest_supplied,,,math:2026-photo
+s_9999dc0efcffb9c7,Mathematics,,,39.0,,,,,,latest_supplied,,,math:2026-photo
+s_9aead52111767c2a,Mathematics,,,38.0,,,,,,latest_supplied,,,math:2026-photo
+s_9c64ccbd9f9b5e52,Mathematics,,,0.0,,,,,,latest_supplied,,,math:2026-photo
+s_9e817c20540fec23,Mathematics,,,42.0,,,,,,latest_supplied,,,math:2026-photo
+s_9f056f3cb80e665c,Mathematics,,,44.0,,,,,,latest_supplied,,,math:2026-photo
+s_9f24033f9a41ac00,Mathematics,,,38.0,,,,,,latest_supplied,,,math:2026-photo
+s_a14bb0bff5b9bc8e,Mathematics,,,38.0,,,,,,latest_supplied,,,math:2026-photo
+s_a15b313848132aaa,Mathematics,,,43.0,,,,,,latest_supplied,,,math:2026-photo
+s_a3e920ec9319ccbb,Mathematics,,,36.0,,,,,,latest_supplied,,,math:2026-photo
+s_a543c1b3b19779c2,Mathematics,,,42.0,,,,,,latest_supplied,,,math:2026-photo
+s_a5a788e3b77897e8,Mathematics,,,34.0,,,,,,latest_supplied,,,math:2026-photo
+s_a6bbd8559fd271d1,Mathematics,,,43.0,,,,,,latest_supplied,,,math:2026-photo
+s_a7fba0ce7ee67ad5,Mathematics,,,22.0,,,,,,latest_supplied,,,math:2026-photo
+s_a7fded5de4135c33,Mathematics,,,42.0,,,,,,latest_supplied,,,math:2026-photo
+s_aaa1039fe050c804,Mathematics,,,43.0,,,,,,latest_supplied,,,math:2026-photo
+s_ac24b75f303f6065,Mathematics,,,42.0,,,,,,latest_supplied,,,math:2026-photo
+s_aca6c85d403d727b,Mathematics,,,39.0,,,,,,latest_supplied,,,math:2026-photo
+s_ad120873cc894d84,Mathematics,,,39.0,,,,,,latest_supplied,,,math:2026-photo
+s_adc251850f615dee,Mathematics,,,40.0,,,,,,latest_supplied,,,math:2026-photo
+s_af358ad2ba87bbd4,Mathematics,,,40.0,,,,,,latest_supplied,,,math:2026-photo
+s_baaa0a4a97739ff2,Mathematics,,,40.0,,,,,,latest_supplied,,,math:2026-photo
+s_bb301c87764472ce,Mathematics,,,41.0,,,,,,latest_supplied,,,math:2026-photo
+s_be931de55fc6fdef,Mathematics,,,44.0,,,,,,latest_supplied,,,math:2026-photo
+s_c63f0eb7cfe8d005,Mathematics,,,42.0,,,,,,latest_supplied,,,math:2026-photo
+s_c6505659c2fee1ab,Mathematics,,,37.0,,,,,,latest_supplied,,,math:2026-photo
+s_c73df71173c4997b,Mathematics,,,36.0,,,,,,latest_supplied,,,math:2026-photo
+s_c7872aacc803a50d,Mathematics,,,43.0,,,,,,latest_supplied,,,math:2026-photo
+s_c8a7c878cd42242e,Mathematics,,,39.0,,,,,,latest_supplied,,,math:2026-photo
+s_ca90bfa15bdae0a0,Mathematics,,,30.0,,,,,,latest_supplied,,,math:2026-photo
+s_cb2046e79965c9a2,Mathematics,,,45.0,,,,,,latest_supplied,,,math:2026-photo
+s_cf0157b4f2d3ed22,Mathematics,,,,,,,,,latest_supplied,,,math:2026-photo
+s_d0302b2c7ce6a2c5,Mathematics,,,38.0,,,,,,latest_supplied,,,math:2026-photo
+s_d2327b30c3c60404,Mathematics,,,45.0,,,,,,latest_supplied,,,math:2026-photo
+s_d2cff4805fd88dc8,Mathematics,,,40.0,,,,,,latest_supplied,,,math:2026-photo
+s_d59a6f9f868be05a,Mathematics,,,30.0,,,,,,latest_supplied,,,math:2026-photo
+s_d84c1bcdfb9d7ac8,Mathematics,,,42.0,,,,,,latest_supplied,,,math:2026-photo
+s_dac813b9a8034131,Mathematics,,,41.0,,,,,,latest_supplied,,,math:2026-photo
+s_dbf8cdefac16a76f,Mathematics,,,48.0,,,,,,latest_supplied,,,math:2026-photo
+s_dd943860dafecd42,Mathematics,,,44.0,,,,,,latest_supplied,,,math:2026-photo
+s_debe59d6f2f7e4e4,Mathematics,,,33.0,,,,,,latest_supplied,,,math:2026-photo
+s_e0913e8f3b28cb69,Mathematics,,,41.0,,,,,,latest_supplied,,,math:2026-photo
+s_e1976833b2ed0bbc,Mathematics,,,40.0,,,,,,latest_supplied,,,math:2026-photo
+s_e54be3f9cfe94034,Mathematics,,,,,,,,,latest_supplied,,,math:2026-photo
+s_eab7f3ee05e77f86,Mathematics,,,41.0,,,,,,latest_supplied,,,math:2026-photo
+s_eba42b0a62abb548,Mathematics,,,37.0,,,,,,latest_supplied,,,math:2026-photo
+s_ec83e42a66076ae3,Mathematics,,,40.0,,,,,,latest_supplied,,,math:2026-photo
+s_ed8b74f2859a7fd5,Mathematics,,,42.0,,,,,,latest_supplied,,,math:2026-photo
+s_ee7a4d485c7f0144,Mathematics,,,42.0,,,,,,latest_supplied,,,math:2026-photo
+s_eff436c6a929561a,Mathematics,,,36.0,,,,,,latest_supplied,,,math:2026-photo
+s_f0f6485c064670be,Mathematics,,,39.0,,,,,,latest_supplied,,,math:2026-photo
+s_f2343aacfdf13312,Mathematics,,,41.0,,,,,,latest_supplied,,,math:2026-photo
+s_f2e4c194bca00dc0,Mathematics,,,41.0,,,,,,latest_supplied,,,math:2026-photo
+s_f4a7adc85f924f5b,Mathematics,,,45.0,,,,,,latest_supplied,,,math:2026-photo
+s_f79d02870d9ce1bc,Mathematics,,,44.0,,,,,,latest_supplied,,,math:2026-photo
+s_fa87b0d4ec47b728,Mathematics,,,42.0,,,,,,latest_supplied,,,math:2026-photo
+s_ffd8c0b78f64ef56,Mathematics,,,38.0,,,,,,latest_supplied,,,math:2026-photo
+s_0143132eba80968c,Object-Oriented Programming,A,77.0,39.0,17.0,21.0,,,9.0,latest_supplied,reported,reported,oop:2026a-a
+s_043d2d1a16ee6502,Object-Oriented Programming,A,61.0,29.0,10.0,20.0,,,8.0,latest_supplied,reported,reported,oop:2026a-a
+s_0523af5dbd363e36,Object-Oriented Programming,A,81.0,37.0,21.0,21.0,,,9.0,latest_supplied,reported,reported,oop:2026a-a
+s_08211518d6fa597d,Object-Oriented Programming,A,81.0,39.0,20.0,22.0,,,9.0,latest_supplied,reported,reported,oop:2026a-a
+s_087cd3e6c81a11ce,Object-Oriented Programming,A,45.0,24.0,7.0,14.0,,,6.0,latest_supplied,reported,reported,oop:2026a-a
+s_1bb47eebcdeaae87,Object-Oriented Programming,A,7.0,,2.0,5.0,,,2.0,latest_supplied,reported,reported,oop:2026a-a
+s_1feedca319e5f1b7,Object-Oriented Programming,A,74.0,36.0,17.0,21.0,,,9.0,latest_supplied,reported,reported,oop:2026a-a
+s_21f73bbb74512d2f,Object-Oriented Programming,A,73.0,38.0,14.0,21.0,,,9.0,latest_supplied,reported,reported,oop:2026a-a
+s_22372b8cc6f888ee,Object-Oriented Programming,A,74.0,38.0,15.0,21.0,,,9.0,latest_supplied,reported,reported,oop:2026a-a
+s_2af9df25243f7e86,Object-Oriented Programming,A,58.0,26.0,15.0,17.0,,,7.0,latest_supplied,reported,reported,oop:2026a-a
+s_2b949caceb65cedf,Object-Oriented Programming,A,63.0,35.0,9.0,19.0,,,8.0,latest_supplied,reported,reported,oop:2026a-a
+s_2ebc8a3657a57b45,Object-Oriented Programming,A,51.0,26.0,10.0,15.0,,,6.0,latest_supplied,reported,reported,oop:2026a-a
+s_3198c96c4c71e2e6,Object-Oriented Programming,A,63.0,29.0,12.0,22.0,,,9.0,latest_supplied,reported,reported,oop:2026a-a
+s_35e234f5aad67c9b,Object-Oriented Programming,A,74.0,40.0,14.0,20.0,,,8.0,latest_supplied,reported,reported,oop:2026a-a
+s_37c6c406ce3cdada,Object-Oriented Programming,A,78.0,37.0,21.0,20.0,,,8.0,latest_supplied,reported,reported,oop:2026a-a
+s_382c82a0769caaae,Object-Oriented Programming,A,61.0,29.0,7.0,23.0,,,10.0,latest_supplied,reported,reported,oop:2026a-a
+s_3f4a31b21812909a,Object-Oriented Programming,A,53.0,31.0,3.0,19.0,,,8.0,latest_supplied,reported,reported,oop:2026a-a
+s_405812c562462d05,Object-Oriented Programming,A,73.0,38.0,12.0,23.0,,,10.0,latest_supplied,reported,reported,oop:2026a-a
+s_440a6db72b744bf4,Object-Oriented Programming,A,67.0,34.0,10.0,23.0,,,10.0,latest_supplied,reported,reported,oop:2026a-a
+s_44adac1c842011df,Object-Oriented Programming,A,76.0,44.0,14.0,18.0,,,7.0,latest_supplied,reported,reported,oop:2026a-a
+s_4557362dd1bd6c54,Object-Oriented Programming,A,81.0,38.0,22.0,20.0,,,8.0,latest_supplied,reported,reported,oop:2026a-a
+s_46b3976d655c0787,Object-Oriented Programming,A,26.0,3.0,7.0,16.0,,,7.0,latest_supplied,reported,reported,oop:2026a-a
+s_4735e345cd4fc178,Object-Oriented Programming,A,71.0,34.0,15.0,22.0,,,9.0,latest_supplied,reported,reported,oop:2026a-a
+s_48b95a5dc7745fed,Object-Oriented Programming,A,71.0,36.0,16.0,18.0,,,8.0,latest_supplied,reported,reported,oop:2026a-a
+s_4d6d9db4273ac055,Object-Oriented Programming,A,51.0,21.0,10.0,20.0,,,8.0,latest_supplied,reported,reported,oop:2026a-a
+s_4dc88d5ad998b92a,Object-Oriented Programming,A,81.0,37.0,20.0,22.0,,,9.0,latest_supplied,reported,reported,oop:2026a-a
+s_54c5a9f5ee6cf100,Object-Oriented Programming,A,83.0,39.0,20.0,24.0,,,10.0,latest_supplied,reported,reported,oop:2026a-a
+s_5800a8d3d7055ff6,Object-Oriented Programming,A,65.0,30.0,13.0,22.0,,,9.0,latest_supplied,reported,reported,oop:2026a-a
+s_5bcfee1fa12d4185,Object-Oriented Programming,A,57.0,28.0,8.0,21.0,,,9.0,latest_supplied,reported,reported,oop:2026a-a
+s_62a19a55afd5a8fc,Object-Oriented Programming,A,81.0,39.0,19.0,23.0,,,10.0,latest_supplied,reported,reported,oop:2026a-a
+s_69acbc4f5efbf3cc,Object-Oriented Programming,A,71.0,37.0,11.0,22.0,,,9.0,latest_supplied,reported,reported,oop:2026a-a
+s_75901b671ff0c71c,Object-Oriented Programming,A,60.0,27.0,11.0,22.0,,,9.0,latest_supplied,reported,reported,oop:2026a-a
+s_762c1fbbc82abae6,Object-Oriented Programming,A,71.0,40.0,12.0,17.0,,,7.0,latest_supplied,reported,reported,oop:2026a-a
+s_792b3e94b4479630,Object-Oriented Programming,A,62.0,32.0,10.0,20.0,,,8.0,latest_supplied,reported,reported,oop:2026a-a
+s_7a0ccb61bbd67f65,Object-Oriented Programming,A,61.0,33.0,10.0,17.0,,,7.0,latest_supplied,reported,reported,oop:2026a-a
+s_7c46659ca5c0973a,Object-Oriented Programming,A,74.0,38.0,14.0,22.0,,,9.0,latest_supplied,reported,reported,oop:2026a-a
+s_83e49bb6ab6263e7,Object-Oriented Programming,A,54.0,26.0,6.0,22.0,,,9.0,latest_supplied,reported,reported,oop:2026a-a
+s_8e7d8c45ba418b9d,Object-Oriented Programming,A,61.0,23.0,15.0,22.0,,,9.0,latest_supplied,reported,reported,oop:2026a-a
+s_91b695c0ef892fd3,Object-Oriented Programming,A,75.0,34.0,17.0,24.0,,,10.0,latest_supplied,reported,reported,oop:2026a-a
+s_92f82d9611281348,Object-Oriented Programming,A,76.0,36.0,17.0,23.0,,,10.0,latest_supplied,reported,reported,oop:2026a-a
+s_94de4eb69058df7c,Object-Oriented Programming,A,51.0,28.0,13.0,9.0,,,4.0,latest_supplied,reported,reported,oop:2026a-a
+s_96cd3664cc024502,Object-Oriented Programming,A,63.0,30.0,14.0,19.0,,,8.0,latest_supplied,reported,reported,oop:2026a-a
+s_97253be59904e35e,Object-Oriented Programming,A,82.0,43.0,18.0,21.0,,,9.0,latest_supplied,reported,reported,oop:2026a-a
+s_9c5600e17e395942,Object-Oriented Programming,A,77.0,36.0,18.0,23.0,,,10.0,latest_supplied,reported,reported,oop:2026a-a
+s_a049d81f120901d2,Object-Oriented Programming,A,60.0,22.0,21.0,17.0,,,7.0,latest_supplied,reported,reported,oop:2026a-a
+s_ae72696d4d220d1a,Object-Oriented Programming,A,46.0,29.0,7.0,10.0,,,4.0,latest_supplied,reported,reported,oop:2026a-a
+s_b0fbc26ecbf82ea0,Object-Oriented Programming,A,80.0,40.0,16.0,24.0,,,10.0,latest_supplied,reported,reported,oop:2026a-a
+s_b46d8f2aa52181c6,Object-Oriented Programming,A,81.0,38.0,21.0,22.0,,,9.0,latest_supplied,reported,reported,oop:2026a-a
+s_b87e529a4fbd0cc4,Object-Oriented Programming,A,68.0,35.0,11.0,22.0,,,9.0,latest_supplied,reported,reported,oop:2026a-a
+s_b96a69daee6d38ce,Object-Oriented Programming,A,71.0,33.0,17.0,19.0,,,8.0,latest_supplied,reported,reported,oop:2026a-a
+s_b9a8245499ef9e0e,Object-Oriented Programming,A,51.0,26.0,6.0,17.0,,,7.0,latest_supplied,reported,reported,oop:2026a-a
+s_bc3cb040662667ec,Object-Oriented Programming,A,71.0,30.0,20.0,21.0,,,9.0,latest_supplied,reported,reported,oop:2026a-a
+s_bc6f611bab49eb1e,Object-Oriented Programming,A,71.0,38.0,9.0,23.0,,,10.0,latest_supplied,reported,reported,oop:2026a-a
+s_bdfa399b00175514,Object-Oriented Programming,A,62.0,27.0,15.0,20.0,,,9.0,latest_supplied,reported,reported,oop:2026a-a
+s_bf239cbf19eb4e1a,Object-Oriented Programming,A,63.0,30.0,13.0,20.0,,,8.0,latest_supplied,reported,reported,oop:2026a-a
+s_bf44ecb179aacd7b,Object-Oriented Programming,A,51.0,23.0,7.0,21.0,,,9.0,latest_supplied,reported,reported,oop:2026a-a
+s_c0dea1a9c2ff421a,Object-Oriented Programming,A,47.0,22.0,5.0,20.0,,,8.0,latest_supplied,reported,reported,oop:2026a-a
+s_c54dbe455bd8d8cc,Object-Oriented Programming,A,71.0,34.0,14.0,22.0,,,9.0,latest_supplied,reported,reported,oop:2026a-a
+s_c696ee2aeb163c70,Object-Oriented Programming,A,81.0,45.0,12.0,23.0,,,10.0,latest_supplied,reported,reported,oop:2026a-a
+s_cb00835871b791bb,Object-Oriented Programming,A,73.0,36.0,18.0,19.0,,,8.0,latest_supplied,reported,reported,oop:2026a-a
+s_dc1dedc2170732b5,Object-Oriented Programming,A,25.0,14.0,7.0,4.0,,,2.0,latest_supplied,reported,reported,oop:2026a-a
+s_e2fedcd01a4fa77c,Object-Oriented Programming,A,0.0,,,0.0,,,0.0,latest_supplied,reported,reported,oop:2026a-a
+s_e7fce3619c491510,Object-Oriented Programming,A,55.0,25.0,12.0,18.0,,,8.0,latest_supplied,reported,reported,oop:2026a-a
+s_e9a3c5304175ee5b,Object-Oriented Programming,A,94.0,49.0,24.0,21.0,,,9.0,latest_supplied,reported,reported,oop:2026a-a
+s_f057c8a16bf3d475,Object-Oriented Programming,A,72.0,33.0,16.0,23.0,,,10.0,latest_supplied,reported,reported,oop:2026a-a
+s_fa81a70c3c913d15,Object-Oriented Programming,A,61.0,25.0,18.0,18.0,,,7.0,latest_supplied,reported,reported,oop:2026a-a
+s_ff80487cd3631daa,Object-Oriented Programming,A,61.0,29.0,14.0,17.0,,,7.0,latest_supplied,reported,reported,oop:2026a-a
+s_03593acf5c4895c9,Object-Oriented Programming,B,82.0,42.0,20.0,20.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_0421f83fa7d23406,Object-Oriented Programming,B,81.0,40.0,21.0,20.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_05959c0aa2f8a19f,Object-Oriented Programming,B,93.0,47.0,24.0,22.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_0a5ca68a6426e025,Object-Oriented Programming,B,81.0,37.0,23.0,21.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_12640f7b4b7f00e6,Object-Oriented Programming,B,61.0,32.0,8.0,21.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_15dd21c420d37c0e,Object-Oriented Programming,B,81.0,34.0,25.0,22.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_1c5a68de6e13777c,Object-Oriented Programming,B,81.0,40.0,20.0,21.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_20cd728b8f99b77a,Object-Oriented Programming,B,81.0,42.0,19.0,20.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_28a9e43c6d229064,Object-Oriented Programming,B,91.0,46.0,23.0,22.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_2a07ced74570f1ff,Object-Oriented Programming,B,41.0,20.0,4.0,17.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_2ca10fd9fe35c0c9,Object-Oriented Programming,B,82.0,42.0,19.0,21.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_2d7e57d79074fec1,Object-Oriented Programming,B,83.0,47.0,16.0,20.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_2e41b140ba7082a8,Object-Oriented Programming,B,45.0,19.0,8.0,18.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_30deaede791d67ef,Object-Oriented Programming,B,63.0,33.0,13.0,17.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_31193e86d617cce7,Object-Oriented Programming,B,85.0,40.0,24.0,21.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_34239ab81fd49b95,Object-Oriented Programming,B,76.0,40.0,17.0,19.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_34abad809ccf8c9c,Object-Oriented Programming,B,81.0,35.0,25.0,21.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_3538e026a53bb2e9,Object-Oriented Programming,B,43.0,20.0,6.0,17.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_36b05c871f3ca48b,Object-Oriented Programming,B,71.0,32.0,19.0,20.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_3721a7f2dff54036,Object-Oriented Programming,B,62.0,28.0,14.0,20.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_4044c5e5e70660db,Object-Oriented Programming,B,61.0,34.0,10.0,17.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_424bfc11c18122f1,Object-Oriented Programming,B,82.0,43.0,19.0,20.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_43a84be778f8d7cc,Object-Oriented Programming,B,82.0,38.0,22.0,22.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_47571502b7873dfc,Object-Oriented Programming,B,81.0,39.0,21.0,21.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_49b643fd8f924e64,Object-Oriented Programming,B,71.0,36.0,16.0,19.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_4c0d03abb8929642,Object-Oriented Programming,B,72.0,37.0,17.0,18.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_4c0f43243f196db1,Object-Oriented Programming,B,71.0,32.0,19.0,20.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_51174c3e1dee2504,Object-Oriented Programming,B,41.0,10.0,14.0,17.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_5857555fe65056c1,Object-Oriented Programming,B,86.0,47.0,19.0,20.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_593a021df5b8063a,Object-Oriented Programming,B,61.0,30.0,11.0,20.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_71ff0267d6a78493,Object-Oriented Programming,B,28.0,10.0,1.0,17.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_7744fe42b4d840ce,Object-Oriented Programming,B,52.0,24.0,9.0,19.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_7832778562a34601,Object-Oriented Programming,B,83.0,46.0,17.0,20.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_7eb586e11613cbea,Object-Oriented Programming,B,81.0,42.0,19.0,20.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_81a3d91b7cf2d46c,Object-Oriented Programming,B,74.0,37.0,19.0,18.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_81b72b1f3d6085ae,Object-Oriented Programming,B,52.0,23.0,12.0,17.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_8513bd0faa396ff2,Object-Oriented Programming,B,81.0,37.0,22.0,22.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_8a2fd579e4aa953a,Object-Oriented Programming,B,66.0,29.0,20.0,17.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_8aee5fd921617021,Object-Oriented Programming,B,71.0,33.0,18.0,20.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_8ff3586525d050d0,Object-Oriented Programming,B,44.0,20.0,5.0,19.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_94b22a621c16efab,Object-Oriented Programming,B,71.0,36.0,15.0,20.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_959f61b3949d41bf,Object-Oriented Programming,B,73.0,40.0,15.0,18.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_96ec521c3ef1b9a1,Object-Oriented Programming,B,62.0,32.0,13.0,17.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_a37ceb6a17954777,Object-Oriented Programming,B,81.0,38.0,21.0,22.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_aba0d93c435d212f,Object-Oriented Programming,B,61.0,28.0,12.0,21.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_abc4fd02018b8c3b,Object-Oriented Programming,B,81.0,40.0,20.0,21.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_b038bc3c8917d71e,Object-Oriented Programming,B,72.0,34.0,20.0,18.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_b53497086997b48a,Object-Oriented Programming,B,76.0,37.0,20.0,19.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_ba8fcda7a3d2dbea,Object-Oriented Programming,B,81.0,41.0,18.0,22.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_bc5b72c08dd95507,Object-Oriented Programming,B,71.0,39.0,13.0,19.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_c14befc1d6192f06,Object-Oriented Programming,B,86.0,44.0,21.0,21.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_c3019f4375cf9a9d,Object-Oriented Programming,B,92.0,45.0,25.0,22.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_c9915a02804e8467,Object-Oriented Programming,B,91.0,43.0,26.0,22.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_ca17228b5bf99034,Object-Oriented Programming,B,91.0,44.0,24.0,23.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_ce844b765afb31cc,Object-Oriented Programming,B,81.0,35.0,26.0,20.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_d37204022281d9ae,Object-Oriented Programming,B,81.0,41.0,19.0,21.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_dd956cb8cf9c97ed,Object-Oriented Programming,B,75.0,40.0,16.0,19.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_e19132e48497b24a,Object-Oriented Programming,B,72.0,38.0,15.0,19.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_e668f6648d409013,Object-Oriented Programming,B,46.0,20.0,9.0,17.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_e6d5ffa649981114,Object-Oriented Programming,B,74.0,35.0,21.0,18.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_e85f8340aaee0d7b,Object-Oriented Programming,B,81.0,41.0,19.0,21.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_efead01e4fc4a17f,Object-Oriented Programming,B,42.0,9.0,14.0,19.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_f086009c6c433e5a,Object-Oriented Programming,B,83.0,40.0,23.0,20.0,,,,latest_supplied,reported,reported,oop:2026a-b
+s_0143132eba80968c,Object-Oriented Programming Lab,A,94.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_043d2d1a16ee6502,Object-Oriented Programming Lab,A,92.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_0523af5dbd363e36,Object-Oriented Programming Lab,A,94.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_08211518d6fa597d,Object-Oriented Programming Lab,A,97.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_087cd3e6c81a11ce,Object-Oriented Programming Lab,A,86.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_1bb47eebcdeaae87,Object-Oriented Programming Lab,A,,,,,,,,latest_supplied,,,oop_lab:2026a-a
+s_1feedca319e5f1b7,Object-Oriented Programming Lab,A,91.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_21f73bbb74512d2f,Object-Oriented Programming Lab,A,94.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_22372b8cc6f888ee,Object-Oriented Programming Lab,A,92.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_2af9df25243f7e86,Object-Oriented Programming Lab,A,94.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_2b949caceb65cedf,Object-Oriented Programming Lab,A,97.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_2ebc8a3657a57b45,Object-Oriented Programming Lab,A,85.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_3198c96c4c71e2e6,Object-Oriented Programming Lab,A,85.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_35e234f5aad67c9b,Object-Oriented Programming Lab,A,97.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_37c6c406ce3cdada,Object-Oriented Programming Lab,A,95.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_382c82a0769caaae,Object-Oriented Programming Lab,A,91.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_3f4a31b21812909a,Object-Oriented Programming Lab,A,92.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_405812c562462d05,Object-Oriented Programming Lab,A,91.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_440a6db72b744bf4,Object-Oriented Programming Lab,A,84.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_44adac1c842011df,Object-Oriented Programming Lab,A,86.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_4557362dd1bd6c54,Object-Oriented Programming Lab,A,93.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_46b3976d655c0787,Object-Oriented Programming Lab,A,,,,,,,,latest_supplied,,,oop_lab:2026a-a
+s_4735e345cd4fc178,Object-Oriented Programming Lab,A,91.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_48b95a5dc7745fed,Object-Oriented Programming Lab,A,92.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_4d6d9db4273ac055,Object-Oriented Programming Lab,A,81.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_4dc88d5ad998b92a,Object-Oriented Programming Lab,A,93.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_54c5a9f5ee6cf100,Object-Oriented Programming Lab,A,97.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_5800a8d3d7055ff6,Object-Oriented Programming Lab,A,95.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_5bcfee1fa12d4185,Object-Oriented Programming Lab,A,84.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_62a19a55afd5a8fc,Object-Oriented Programming Lab,A,97.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_69acbc4f5efbf3cc,Object-Oriented Programming Lab,A,91.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_75901b671ff0c71c,Object-Oriented Programming Lab,A,95.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_762c1fbbc82abae6,Object-Oriented Programming Lab,A,81.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_792b3e94b4479630,Object-Oriented Programming Lab,A,81.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_7a0ccb61bbd67f65,Object-Oriented Programming Lab,A,81.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_7c46659ca5c0973a,Object-Oriented Programming Lab,A,88.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_83e49bb6ab6263e7,Object-Oriented Programming Lab,A,85.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_8e7d8c45ba418b9d,Object-Oriented Programming Lab,A,81.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_91b695c0ef892fd3,Object-Oriented Programming Lab,A,97.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_92f82d9611281348,Object-Oriented Programming Lab,A,97.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_94de4eb69058df7c,Object-Oriented Programming Lab,A,,,,,,,,latest_supplied,,,oop_lab:2026a-a
+s_96cd3664cc024502,Object-Oriented Programming Lab,A,85.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_97253be59904e35e,Object-Oriented Programming Lab,A,91.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_9c5600e17e395942,Object-Oriented Programming Lab,A,91.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_a049d81f120901d2,Object-Oriented Programming Lab,A,86.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_ae72696d4d220d1a,Object-Oriented Programming Lab,A,,,,,,,,latest_supplied,,,oop_lab:2026a-a
+s_b0fbc26ecbf82ea0,Object-Oriented Programming Lab,A,95.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_b46d8f2aa52181c6,Object-Oriented Programming Lab,A,93.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_b87e529a4fbd0cc4,Object-Oriented Programming Lab,A,91.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_b96a69daee6d38ce,Object-Oriented Programming Lab,A,91.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_b9a8245499ef9e0e,Object-Oriented Programming Lab,A,81.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_bc3cb040662667ec,Object-Oriented Programming Lab,A,91.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_bc6f611bab49eb1e,Object-Oriented Programming Lab,A,92.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_bdfa399b00175514,Object-Oriented Programming Lab,A,87.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_bf239cbf19eb4e1a,Object-Oriented Programming Lab,A,81.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_bf44ecb179aacd7b,Object-Oriented Programming Lab,A,92.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_c0dea1a9c2ff421a,Object-Oriented Programming Lab,A,91.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_c54dbe455bd8d8cc,Object-Oriented Programming Lab,A,97.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_c696ee2aeb163c70,Object-Oriented Programming Lab,A,92.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_cb00835871b791bb,Object-Oriented Programming Lab,A,91.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_dc1dedc2170732b5,Object-Oriented Programming Lab,A,,,,,,,,latest_supplied,,,oop_lab:2026a-a
+s_e7fce3619c491510,Object-Oriented Programming Lab,A,95.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_e9a3c5304175ee5b,Object-Oriented Programming Lab,A,93.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_f057c8a16bf3d475,Object-Oriented Programming Lab,A,91.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_fa81a70c3c913d15,Object-Oriented Programming Lab,A,84.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_ff80487cd3631daa,Object-Oriented Programming Lab,A,83.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-a
+s_03593acf5c4895c9,Object-Oriented Programming Lab,B,98.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_0421f83fa7d23406,Object-Oriented Programming Lab,B,96.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_05959c0aa2f8a19f,Object-Oriented Programming Lab,B,96.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_0a5ca68a6426e025,Object-Oriented Programming Lab,B,98.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_12640f7b4b7f00e6,Object-Oriented Programming Lab,B,84.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_15dd21c420d37c0e,Object-Oriented Programming Lab,B,92.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_1c5a68de6e13777c,Object-Oriented Programming Lab,B,98.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_20cd728b8f99b77a,Object-Oriented Programming Lab,B,96.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_28a9e43c6d229064,Object-Oriented Programming Lab,B,98.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_2a07ced74570f1ff,Object-Oriented Programming Lab,B,82.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_2ca10fd9fe35c0c9,Object-Oriented Programming Lab,B,98.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_2d7e57d79074fec1,Object-Oriented Programming Lab,B,94.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_2e41b140ba7082a8,Object-Oriented Programming Lab,B,92.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_30deaede791d67ef,Object-Oriented Programming Lab,B,76.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_31193e86d617cce7,Object-Oriented Programming Lab,B,98.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_34239ab81fd49b95,Object-Oriented Programming Lab,B,94.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_34abad809ccf8c9c,Object-Oriented Programming Lab,B,91.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_3538e026a53bb2e9,Object-Oriented Programming Lab,B,82.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_36b05c871f3ca48b,Object-Oriented Programming Lab,B,98.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_3721a7f2dff54036,Object-Oriented Programming Lab,B,91.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_4044c5e5e70660db,Object-Oriented Programming Lab,B,94.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_424bfc11c18122f1,Object-Oriented Programming Lab,B,86.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_43a84be778f8d7cc,Object-Oriented Programming Lab,B,98.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_47571502b7873dfc,Object-Oriented Programming Lab,B,92.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_49b643fd8f924e64,Object-Oriented Programming Lab,B,91.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_4c0d03abb8929642,Object-Oriented Programming Lab,B,88.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_4c0f43243f196db1,Object-Oriented Programming Lab,B,91.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_51174c3e1dee2504,Object-Oriented Programming Lab,B,87.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_5857555fe65056c1,Object-Oriented Programming Lab,B,92.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_593a021df5b8063a,Object-Oriented Programming Lab,B,84.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_71ff0267d6a78493,Object-Oriented Programming Lab,B,75.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_7744fe42b4d840ce,Object-Oriented Programming Lab,B,92.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_7832778562a34601,Object-Oriented Programming Lab,B,92.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_7eb586e11613cbea,Object-Oriented Programming Lab,B,88.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_81a3d91b7cf2d46c,Object-Oriented Programming Lab,B,83.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_81b72b1f3d6085ae,Object-Oriented Programming Lab,B,86.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_8513bd0faa396ff2,Object-Oriented Programming Lab,B,92.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_8a2fd579e4aa953a,Object-Oriented Programming Lab,B,72.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_8aee5fd921617021,Object-Oriented Programming Lab,B,92.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_8ff3586525d050d0,Object-Oriented Programming Lab,B,78.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_94b22a621c16efab,Object-Oriented Programming Lab,B,92.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_959f61b3949d41bf,Object-Oriented Programming Lab,B,92.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_96ec521c3ef1b9a1,Object-Oriented Programming Lab,B,96.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_a37ceb6a17954777,Object-Oriented Programming Lab,B,97.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_aba0d93c435d212f,Object-Oriented Programming Lab,B,86.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_abc4fd02018b8c3b,Object-Oriented Programming Lab,B,92.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_b038bc3c8917d71e,Object-Oriented Programming Lab,B,94.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_b53497086997b48a,Object-Oriented Programming Lab,B,91.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_ba8fcda7a3d2dbea,Object-Oriented Programming Lab,B,96.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_bc5b72c08dd95507,Object-Oriented Programming Lab,B,91.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_c14befc1d6192f06,Object-Oriented Programming Lab,B,92.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_c3019f4375cf9a9d,Object-Oriented Programming Lab,B,98.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_c9915a02804e8467,Object-Oriented Programming Lab,B,94.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_ca17228b5bf99034,Object-Oriented Programming Lab,B,98.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_ce844b765afb31cc,Object-Oriented Programming Lab,B,98.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_d37204022281d9ae,Object-Oriented Programming Lab,B,98.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_dd956cb8cf9c97ed,Object-Oriented Programming Lab,B,96.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_e19132e48497b24a,Object-Oriented Programming Lab,B,96.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_e668f6648d409013,Object-Oriented Programming Lab,B,81.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_e6d5ffa649981114,Object-Oriented Programming Lab,B,91.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_e85f8340aaee0d7b,Object-Oriented Programming Lab,B,96.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_efead01e4fc4a17f,Object-Oriented Programming Lab,B,92.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_f086009c6c433e5a,Object-Oriented Programming Lab,B,96.0,,,,,,,latest_supplied,reported,,oop_lab:2026a-b
+s_0143132eba80968c,Software Engineering,A,83.0,41.0,23.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_043d2d1a16ee6502,Software Engineering,A,85.0,40.0,24.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_0523af5dbd363e36,Software Engineering,A,90.0,44.0,25.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_08211518d6fa597d,Software Engineering,A,78.0,36.0,21.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_087cd3e6c81a11ce,Software Engineering,A,76.0,40.0,16.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_1bb47eebcdeaae87,Software Engineering,A,5.0,0.0,,,,,,latest_supplied,calculated,,se:2026a-a
+s_1feedca319e5f1b7,Software Engineering,A,83.0,41.0,22.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_21f73bbb74512d2f,Software Engineering,A,93.0,46.0,25.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_22372b8cc6f888ee,Software Engineering,A,87.0,44.0,24.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_2af9df25243f7e86,Software Engineering,A,86.0,41.0,25.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_2b949caceb65cedf,Software Engineering,A,94.0,47.0,25.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_2ebc8a3657a57b45,Software Engineering,A,80.0,40.0,20.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_3198c96c4c71e2e6,Software Engineering,A,65.0,27.0,18.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_35e234f5aad67c9b,Software Engineering,A,90.0,43.0,25.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_37c6c406ce3cdada,Software Engineering,A,85.0,39.0,25.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_382c82a0769caaae,Software Engineering,A,66.0,25.0,19.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_3f4a31b21812909a,Software Engineering,A,77.0,36.0,20.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_405812c562462d05,Software Engineering,A,88.0,41.0,25.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_440a6db72b744bf4,Software Engineering,A,90.0,47.0,22.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_44adac1c842011df,Software Engineering,A,94.0,49.0,24.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_4557362dd1bd6c54,Software Engineering,A,85.0,42.0,24.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_46b3976d655c0787,Software Engineering,A,48.0,21.0,17.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_4735e345cd4fc178,Software Engineering,A,83.0,38.0,24.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_48b95a5dc7745fed,Software Engineering,A,79.0,36.0,21.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_4d6d9db4273ac055,Software Engineering,A,81.0,39.0,,,,,,latest_supplied,calculated,,se:2026a-a
+s_4dc88d5ad998b92a,Software Engineering,A,90.0,46.0,24.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_54c5a9f5ee6cf100,Software Engineering,A,87.0,44.0,21.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_5800a8d3d7055ff6,Software Engineering,A,87.0,44.0,23.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_5bcfee1fa12d4185,Software Engineering,A,80.0,37.0,24.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_62a19a55afd5a8fc,Software Engineering,A,82.0,39.0,24.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_69acbc4f5efbf3cc,Software Engineering,A,94.0,48.0,24.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_75901b671ff0c71c,Software Engineering,A,74.5,31.5,22.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_762c1fbbc82abae6,Software Engineering,A,75.0,34.0,21.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_792b3e94b4479630,Software Engineering,A,66.0,29.0,20.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_7a0ccb61bbd67f65,Software Engineering,A,92.0,47.0,24.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_7c46659ca5c0973a,Software Engineering,A,82.0,40.0,20.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_83e49bb6ab6263e7,Software Engineering,A,79.0,33.0,25.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_8e7d8c45ba418b9d,Software Engineering,A,71.0,30.0,22.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_91b695c0ef892fd3,Software Engineering,A,84.0,38.0,24.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_92f82d9611281348,Software Engineering,A,90.0,45.0,25.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_94de4eb69058df7c,Software Engineering,A,83.0,42.0,22.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_96cd3664cc024502,Software Engineering,A,77.0,35.0,21.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_97253be59904e35e,Software Engineering,A,92.0,45.0,26.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_9c5600e17e395942,Software Engineering,A,90.0,44.0,25.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_a049d81f120901d2,Software Engineering,A,79.5,36.5,25.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_ae72696d4d220d1a,Software Engineering,A,47.0,25.0,17.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_b0fbc26ecbf82ea0,Software Engineering,A,89.0,41.0,25.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_b46d8f2aa52181c6,Software Engineering,A,79.0,36.0,22.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_b87e529a4fbd0cc4,Software Engineering,A,82.0,39.0,25.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_b96a69daee6d38ce,Software Engineering,A,90.0,45.0,23.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_b9a8245499ef9e0e,Software Engineering,A,74.0,34.0,21.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_bc3cb040662667ec,Software Engineering,A,86.0,44.0,25.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_bc6f611bab49eb1e,Software Engineering,A,89.0,44.0,25.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_bdfa399b00175514,Software Engineering,A,93.0,47.0,26.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_bf239cbf19eb4e1a,Software Engineering,A,63.0,28.0,16.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_bf44ecb179aacd7b,Software Engineering,A,83.0,39.0,24.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_c0dea1a9c2ff421a,Software Engineering,A,82.0,41.0,21.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_c54dbe455bd8d8cc,Software Engineering,A,71.0,31.0,20.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_c696ee2aeb163c70,Software Engineering,A,86.0,39.0,25.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_cb00835871b791bb,Software Engineering,A,76.0,35.0,22.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_dc1dedc2170732b5,Software Engineering,A,47.0,27.0,20.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_e2fedcd01a4fa77c,Software Engineering,A,,,,,,,,latest_supplied,,,se:2026a-a
+s_e7fce3619c491510,Software Engineering,A,75.0,34.0,25.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_e9a3c5304175ee5b,Software Engineering,A,89.0,43.0,25.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_f057c8a16bf3d475,Software Engineering,A,79.0,35.0,23.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_fa81a70c3c913d15,Software Engineering,A,70.0,28.0,21.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_ff80487cd3631daa,Software Engineering,A,77.0,37.0,22.0,,,,,latest_supplied,calculated,,se:2026a-a
+s_03593acf5c4895c9,Software Engineering,B,81.0,38.0,19.0,22.0,,,9.0,latest_supplied,reported,reported,se:2026a-b
+s_0421f83fa7d23406,Software Engineering,B,82.0,37.0,21.0,24.0,,,10.0,latest_supplied,reported,reported,se:2026a-b
+s_05959c0aa2f8a19f,Software Engineering,B,81.0,40.0,21.0,20.0,,,9.0,latest_supplied,reported,reported,se:2026a-b
+s_0a5ca68a6426e025,Software Engineering,B,81.0,37.0,22.0,22.0,,,9.0,latest_supplied,reported,reported,se:2026a-b
+s_12640f7b4b7f00e6,Software Engineering,B,62.0,31.0,14.0,17.0,,,7.0,latest_supplied,reported,reported,se:2026a-b
+s_15dd21c420d37c0e,Software Engineering,B,81.0,40.0,19.0,22.0,,,9.0,latest_supplied,reported,reported,se:2026a-b
+s_1c5a68de6e13777c,Software Engineering,B,76.0,33.0,19.0,24.0,,,10.0,latest_supplied,reported,reported,se:2026a-b
+s_20cd728b8f99b77a,Software Engineering,B,82.0,40.0,22.0,20.0,,,9.0,latest_supplied,reported,reported,se:2026a-b
+s_28a9e43c6d229064,Software Engineering,B,95.0,46.0,25.0,24.0,,,10.0,latest_supplied,reported,reported,se:2026a-b
+s_2a07ced74570f1ff,Software Engineering,B,63.0,34.0,10.0,19.0,,,8.0,latest_supplied,reported,reported,se:2026a-b
+s_2ca10fd9fe35c0c9,Software Engineering,B,85.0,40.0,25.0,20.0,,,9.0,latest_supplied,reported,reported,se:2026a-b
+s_2d7e57d79074fec1,Software Engineering,B,73.0,32.0,24.0,17.0,,,7.0,latest_supplied,reported,reported,se:2026a-b
+s_2e41b140ba7082a8,Software Engineering,B,61.0,30.0,12.0,17.0,,,7.0,latest_supplied,reported,reported,se:2026a-b
+s_30deaede791d67ef,Software Engineering,B,68.0,35.0,16.0,17.0,,,7.0,latest_supplied,reported,reported,se:2026a-b
+s_31193e86d617cce7,Software Engineering,B,81.0,35.0,20.0,24.0,,,10.0,latest_supplied,reported,reported,se:2026a-b
+s_34239ab81fd49b95,Software Engineering,B,78.0,39.0,20.0,19.0,,,8.0,latest_supplied,reported,reported,se:2026a-b
+s_34abad809ccf8c9c,Software Engineering,B,74.0,32.0,22.0,20.0,,,9.0,latest_supplied,reported,reported,se:2026a-b
+s_3538e026a53bb2e9,Software Engineering,B,71.0,37.0,15.0,19.0,,,8.0,latest_supplied,reported,reported,se:2026a-b
+s_36b05c871f3ca48b,Software Engineering,B,78.0,38.0,21.0,19.0,,,8.0,latest_supplied,reported,reported,se:2026a-b
+s_3721a7f2dff54036,Software Engineering,B,77.0,38.0,20.0,19.0,,,8.0,latest_supplied,reported,reported,se:2026a-b
+s_4044c5e5e70660db,Software Engineering,B,84.0,42.0,23.0,19.0,,,8.0,latest_supplied,reported,reported,se:2026a-b
+s_424bfc11c18122f1,Software Engineering,B,73.0,34.0,19.0,20.0,,,9.0,latest_supplied,reported,reported,se:2026a-b
+s_43a84be778f8d7cc,Software Engineering,B,78.0,37.0,19.0,22.0,,,9.0,latest_supplied,reported,reported,se:2026a-b
+s_47571502b7873dfc,Software Engineering,B,78.0,36.0,20.0,22.0,,,9.0,latest_supplied,reported,reported,se:2026a-b
+s_49b643fd8f924e64,Software Engineering,B,76.0,36.0,21.0,19.0,,,8.0,latest_supplied,reported,reported,se:2026a-b
+s_4c0d03abb8929642,Software Engineering,B,74.0,42.0,17.0,15.0,,,7.0,latest_supplied,reported,reported,se:2026a-b
+s_4c0f43243f196db1,Software Engineering,B,74.0,38.0,21.0,15.0,,,6.0,latest_supplied,reported,reported,se:2026a-b
+s_51174c3e1dee2504,Software Engineering,B,41.0,13.0,6.0,22.0,,,9.0,latest_supplied,reported,reported,se:2026a-b
+s_5857555fe65056c1,Software Engineering,B,74.0,38.0,17.0,19.0,,,8.0,latest_supplied,reported,reported,se:2026a-b
+s_593a021df5b8063a,Software Engineering,B,71.0,35.0,18.0,17.0,,,7.0,latest_supplied,reported,reported,se:2026a-b
+s_71ff0267d6a78493,Software Engineering,B,51.0,24.0,10.0,15.0,,,6.0,latest_supplied,reported,reported,se:2026a-b
+s_7744fe42b4d840ce,Software Engineering,B,62.0,26.0,17.0,19.0,,,8.0,latest_supplied,reported,reported,se:2026a-b
+s_7832778562a34601,Software Engineering,B,81.0,40.0,20.0,19.0,,,8.0,latest_supplied,reported,reported,se:2026a-b
+s_7eb586e11613cbea,Software Engineering,B,72.0,35.0,18.0,19.0,,,8.0,latest_supplied,reported,reported,se:2026a-b
+s_81a3d91b7cf2d46c,Software Engineering,B,82.0,40.0,20.0,22.0,,,9.0,latest_supplied,reported,reported,se:2026a-b
+s_81b72b1f3d6085ae,Software Engineering,B,81.0,42.0,20.0,19.0,,,8.0,latest_supplied,reported,reported,se:2026a-b
+s_8513bd0faa396ff2,Software Engineering,B,72.0,39.0,19.0,14.0,,,6.0,latest_supplied,reported,reported,se:2026a-b
+s_8a2fd579e4aa953a,Software Engineering,B,84.0,37.0,23.0,24.0,,,10.0,latest_supplied,reported,reported,se:2026a-b
+s_8aee5fd921617021,Software Engineering,B,71.0,31.0,20.0,17.0,,,7.0,latest_supplied,reported,reported,se:2026a-b
+s_8ff3586525d050d0,Software Engineering,B,64.0,24.0,21.0,19.0,,,8.0,latest_supplied,reported,reported,se:2026a-b
+s_94b22a621c16efab,Software Engineering,B,74.0,35.0,19.0,20.0,,,9.0,latest_supplied,reported,reported,se:2026a-b
+s_959f61b3949d41bf,Software Engineering,B,66.0,30.0,17.0,19.0,,,8.0,latest_supplied,reported,reported,se:2026a-b
+s_96ec521c3ef1b9a1,Software Engineering,B,87.0,39.0,24.0,24.0,,,10.0,latest_supplied,reported,reported,se:2026a-b
+s_a37ceb6a17954777,Software Engineering,B,74.0,33.0,17.0,24.0,,,10.0,latest_supplied,reported,reported,se:2026a-b
+s_aba0d93c435d212f,Software Engineering,B,81.0,38.0,22.0,20.0,,,9.0,latest_supplied,reported,reported,se:2026a-b
+s_abc4fd02018b8c3b,Software Engineering,B,91.0,41.0,24.0,24.0,,,10.0,latest_supplied,reported,reported,se:2026a-b
+s_b038bc3c8917d71e,Software Engineering,B,71.0,35.0,21.0,15.0,,,6.0,latest_supplied,reported,reported,se:2026a-b
+s_b53497086997b48a,Software Engineering,B,67.0,30.0,20.0,17.0,,,7.0,latest_supplied,reported,reported,se:2026a-b
+s_ba8fcda7a3d2dbea,Software Engineering,B,85.0,41.0,25.0,19.0,,,8.0,latest_supplied,reported,reported,se:2026a-b
+s_bc5b72c08dd95507,Software Engineering,B,68.0,28.0,16.0,24.0,,,10.0,latest_supplied,reported,reported,se:2026a-b
+s_c14befc1d6192f06,Software Engineering,B,75.0,33.0,20.0,22.0,,,9.0,latest_supplied,reported,reported,se:2026a-b
+s_c3019f4375cf9a9d,Software Engineering,B,77.0,37.0,18.0,22.0,,,9.0,latest_supplied,reported,reported,se:2026a-b
+s_c9915a02804e8467,Software Engineering,B,77.0,33.0,24.0,20.0,,,9.0,latest_supplied,reported,reported,se:2026a-b
+s_ca17228b5bf99034,Software Engineering,B,82.0,40.0,18.0,24.0,,,10.0,latest_supplied,reported,reported,se:2026a-b
+s_ce844b765afb31cc,Software Engineering,B,76.0,36.0,16.0,24.0,,,10.0,latest_supplied,reported,reported,se:2026a-b
+s_d37204022281d9ae,Software Engineering,B,72.0,28.0,22.0,22.0,,,9.0,latest_supplied,reported,reported,se:2026a-b
+s_dd956cb8cf9c97ed,Software Engineering,B,91.0,41.0,24.0,24.0,,,10.0,latest_supplied,reported,reported,se:2026a-b
+s_e19132e48497b24a,Software Engineering,B,84.0,43.0,22.0,19.0,,,8.0,latest_supplied,reported,reported,se:2026a-b
+s_e668f6648d409013,Software Engineering,B,65.0,31.0,19.0,15.0,,,6.0,latest_supplied,reported,reported,se:2026a-b
+s_e6d5ffa649981114,Software Engineering,B,77.0,37.0,18.0,22.0,,,9.0,latest_supplied,reported,reported,se:2026a-b
+s_e85f8340aaee0d7b,Software Engineering,B,82.0,42.0,21.0,19.0,,,8.0,latest_supplied,reported,reported,se:2026a-b
+s_efead01e4fc4a17f,Software Engineering,B,71.0,31.0,18.0,20.0,,,9.0,latest_supplied,reported,reported,se:2026a-b
+s_f086009c6c433e5a,Software Engineering,B,76.0,33.0,19.0,24.0,,,10.0,latest_supplied,reported,reported,se:2026a-b

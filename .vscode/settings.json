@@ -1,0 +1,18 @@
+{
+  "[python]": {
+    "editor.quickSuggestions": {
+      "other": true,
+      "comments": false,
+      "strings": false
+    },
+    "editor.suggestOnTriggerCharacters": true,
+    "editor.suggest.matchOnWordStartOnly": false
+  },
+  "python.analysis.indexing": false,
+  "files.watcherExclude": {
+    "**/.venv/**": true
+  },
+  "search.exclude": {
+    "**/.venv": true
+  }
+}

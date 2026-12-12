@@ -1,0 +1,10 @@
+source_id,source_locator,issue,student_id,assessment_id,detail
+SRC113,"column 4, handwritten entry 8",crossed_out,,,Crossed-out source entry ignored.
+SRC113,"column 4, handwritten entry 26",crossed_out,,,Crossed-out source entry ignored.
+SRC113,"column 1, handwritten entry 18; column 3, handwritten entry 11",conflicting_scores,s_cf0157b4f2d3ed22,math:2026-photo:endterm,"The same handwritten ID has incompatible uncrossed marks (45, 40)."
+SRC113,"column 2, handwritten entry 30; column 4, handwritten entry 22",conflicting_scores,s_e54be3f9cfe94034,math:2026-photo:endterm,"The same handwritten ID has incompatible uncrossed marks (38, 40)."
+SRC074,"column 2, handwritten entry 2",unclear,s_4d6d9db4273ac055,se:2026a-a:midterm,midterm could not be accepted as a numeric score.
+SRC074,"column 2, handwritten entry 9",unclear,s_e2fedcd01a4fa77c,se:2026a-a:midterm,midterm could not be accepted as a numeric score.
+SRC074,"column 3, handwritten entry 10",unclear,s_1bb47eebcdeaae87,se:2026a-a:midterm,midterm could not be accepted as a numeric score.
+SRC101,sheet row 38,published_total_differs_from_components,,,Source total 33. Sum of transcribed components 31. Published values retained.
+SRC095,visible entry 12,published_total_differs_from_components,,,Source total 91. Sum of transcribed components 93. Published values retained.

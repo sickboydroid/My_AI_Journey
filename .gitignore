@@ -15,3 +15,4 @@ venv/
 # Local workspace files
 test
 /notes
+numpy-100/
