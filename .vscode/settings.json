@@ -6,7 +6,8 @@
       "strings": false
     },
     "editor.suggestOnTriggerCharacters": true,
-    "editor.suggest.matchOnWordStartOnly": false
+    "editor.suggest.matchOnWordStartOnly": false,
+    "editor.parameterHints.enabled": true
   },
   "python.analysis.indexing": false,
   "files.watcherExclude": {
@@ -14,5 +15,9 @@
   },
   "search.exclude": {
     "**/.venv": true
-  }
+  },
+  "python.defaultInterpreterPath": "${env:HOME}/.local/share/venvs/mls-tensorflow/bin/python",
+  "python.analysis.diagnosticMode": "openFilesOnly",
+  "python-envs.workspaceSearchPaths": [],
+  "python.analysis.excludeLibraryDiagnostics": true
 }
