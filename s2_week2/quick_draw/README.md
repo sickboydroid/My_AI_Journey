@@ -50,7 +50,7 @@ python download/download_data.py --classes apple butterfly tree --limit 5000
 
 The script writes one `.npy` file per category to `Data/`. See [the data format](download/README.md) and [all available categories](download/categories.txt).
 
-Open `train_cnn.ipynb` for CNN training and evaluation. The notebook streams new batches of drawings from the memory-mapped files, keeps class IDs fixed, and saves stage checkpoints with their label mappings. It can also be run using `ipython train_cnn.ipynb` from the project directory. The original dense model experiment remains in `train_dense.ipynb`. The `guess_me_convo_saved.ipynb` notebook resumes training from the best checkpoint. Open `evaluate_categories.ipynb` to evaluate 500 randomly sampled drawings per category. It ranks accuracy and false-positive counts, reports each category’s share of all mistakes, and highlights overlap between the 100 lowest-accuracy categories and the 100 most frequent false-positive categories.
+Open `train_cnn.ipynb` for CNN training and evaluation. The notebook streams new batches of drawings from the memory-mapped files, keeps class IDs fixed, and saves stage checkpoints with their label mappings. It can also be run using `ipython train_cnn.ipynb` from the project directory. The original dense model experiment remains in `train_dense.ipynb`. Set `resume_from` and the starting batch in `train_cnn.ipynb` to continue from a saved checkpoint. Open `evaluate_categories.ipynb` to evaluate 500 randomly sampled drawings per category. It ranks accuracy and false-positive counts, reports each category’s share of all mistakes, and highlights overlap between the 100 lowest-accuracy categories and the 100 most frequent false-positive categories.
 
 For the reduced 200-category experiment, `categories_200.json` lists the retained and excluded categories. Open `guess_me_200.ipynb` to train the same CNN with groups of 100 categories, at most 15 epochs per stage, and best-checkpoint saving to `saved_models/best_200.keras`.
 
@@ -68,7 +68,6 @@ python web_interface/export_model.py --model saved_models/model_345_best.keras -
 quick-draw/
 ├── train_cnn.ipynb   # CNN training and evaluation
 ├── train_dense.ipynb         # Original dense classifier
-├── guess_me_convo_saved.ipynb # Resume CNN training
 ├── evaluate_categories.ipynb # Evaluate each category
 ├── categories_200.json    # Retained and excluded categories
 ├── guess_me_200.ipynb     # Train the 200-category CNN
