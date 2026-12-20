@@ -8,6 +8,7 @@ Data/*
 model_*.keras
 model_*.labels.json
 saved_models/*
+!saved_models/README.md
 !saved_models/model_11_dense.labels.json
 !saved_models/model_345_best.labels.json
 
