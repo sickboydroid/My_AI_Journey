@@ -375,4 +375,4 @@ plt.show()
 
 ## Training
 
-Open [train.ipynb](../train.ipynb) to select the number of categories and drawings per stage. The notebook reads the memory-mapped arrays directly, reserves fixed test and validation examples, shuffles training groups and normalizes mini-batches to [0, 1].
+Use [train.py](../train.py) or [train.ipynb](../train.ipynb) to select the number of categories and drawings per stage. The trainer reads the memory-mapped arrays directly, reserves fixed test and validation examples, shuffles training groups and normalizes mini-batches to [0, 1].

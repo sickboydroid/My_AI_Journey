@@ -12,8 +12,10 @@ saved_models/*
 !saved_models/model_11_dense.labels.json
 !saved_models/model_345_best.labels.json
 !saved_models/best_200.labels.json
+!saved_models/best_20.labels.json
 
 # Generated browser exports
 /web_interface/[0-9]*/
+/web_interface/models/
 /web_interface/models.json
 /web_interface/weights.bin
