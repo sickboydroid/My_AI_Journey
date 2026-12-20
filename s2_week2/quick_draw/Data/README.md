@@ -373,18 +373,6 @@ plt.axis('off')
 plt.show()
 ```
 
-## Loading a balanced training subset
+## Training
 
-The project's `data_loader.py` uses memory-mapped files, samples rows without replacement and writes directly into one shuffled output array.
-
-```python
-from data_loader import load_data
-
-X, y, mapping = load_data(300, dtype=np.float16)
-print(X.shape)  # (103500, 4096)
-print(y.shape)  # (103500,)
-```
-
-`X` is normalized to [0, 1], `y` contains integer class IDs, and `mapping` lists the class names in label order. With 300 drawings per class, `X` uses about 0.85 GB with `float16`, or 1.70 GB with `float32`. Increase the sample count once sufficient RAM is available.
-
-Use `X.shape[1]` as the dense model input dimension and `len(mapping)` as the number of output classes. The alphabetical label order changed when the dataset expanded from 10 to 30 classes. For an older model trained on the 10-class dataset, the original mapping was airplane, bicycle, butterfly, cat, elephant, fish, guitar, house, octopus, pizza. Always save the label mapping alongside a trained model.
+Open [train.ipynb](../train.ipynb) to select the number of categories and drawings per stage. The notebook reads the memory-mapped arrays directly, reserves fixed test and validation examples, shuffles training groups and normalizes mini-batches to [0, 1].
