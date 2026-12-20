@@ -1,43 +1,45 @@
-// A dense neural network only needs matrix multiplication, ReLU and softmax.
-export async function loadModel() {
-  const [metadataResponse, weightsResponse] = await Promise.all([
-    fetch(new URL('model.json', import.meta.url)),
-    fetch(new URL('weights.bin', import.meta.url)),
-  ]);
-  if (!metadataResponse.ok || !weightsResponse.ok) {
-    throw new Error('Unable to fetch model files');
-  }
-  const metadata = await metadataResponse.json();
-  const weights = new Float32Array(await weightsResponse.arrayBuffer());
-  if (weights.length !== metadata.weightCount) {
-    throw new Error('Model weights do not match the metadata');
-  }
-  return { ...metadata, weights };
-}
+// Manage the browser's local inference worker. Only one prediction is in flight.
+export function loadModel(onProgress = () => {}) {
+  return new Promise((resolve, reject) => {
+    const worker = new Worker(new URL('inference-worker.js?v=5', import.meta.url));
+    let pending = null;
+    let failure = null;
+    let ready = false;
 
-export function predictDrawing(pixels, model) {
-  if (pixels.length !== model.side * model.side) {
-    throw new Error('Incorrect image size');
-  }
-  let input = Float32Array.from(pixels, pixel => pixel / 255);
-  for (const layer of model.layers) {
-    // Keras stores Dense kernels as [input, output], in row-major order.
-    const output = model.weights.slice(layer.biasOffset, layer.biasOffset + layer.units);
-    for (let i = 0; i < input.length; i++) {
-      const value = input[i];
-      if (value === 0) continue;
-      const row = layer.kernelOffset + i * layer.units;
-      for (let j = 0; j < layer.units; j++) {
-        output[j] += value * model.weights[row + j];
+    function fail(error) {
+      failure = error;
+      if (pending) {
+        pending.reject(error);
+        pending = null;
       }
+      if (!ready) reject(error);
+      worker.terminate();
     }
-    if (layer.activation === 'relu') {
-      for (let j = 0; j < output.length; j++) output[j] = Math.max(0, output[j]);
+
+    function predict(pixels) {
+      if (failure) return Promise.reject(failure);
+      if (pending) return Promise.reject(new Error('Already predicting'));
+      return new Promise((resolve, reject) => {
+        pending = { resolve, reject };
+        worker.postMessage({ type: 'predict', pixels });
+      });
     }
-    input = output;
-  }
-  const max = Math.max(...input);
-  const exps = Array.from(input, value => Math.exp(value - max));
-  const total = exps.reduce((sum, value) => sum + value, 0);
-  return exps.map(value => value / total);
+
+    worker.onmessage = ({ data }) => {
+      if (data.type === 'progress') {
+        onProgress(data.fraction);
+      } else if (data.type === 'ready') {
+        ready = true;
+        resolve({ side: data.side, labels: data.labels, predict });
+      } else if (data.type === 'prediction' || data.type === 'predictionError') {
+        const request = pending;
+        pending = null;
+        if (data.type === 'prediction') request?.resolve(data.scores);
+        else request?.reject(new Error(data.message));
+      } else if (data.type === 'loadError') {
+        fail(new Error(data.message));
+      }
+    };
+    worker.onerror = event => fail(new Error(event.message || 'Inference worker failed'));
+  });
 }

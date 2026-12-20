@@ -1,11 +1,27 @@
-import { loadModel, predictDrawing } from './model.js';
+import { loadModel } from './model.js?v=5';
 
 const element = document.querySelector('.drawing-app');
+const loading = element.querySelector('.model-loading');
+const loadingMessage = element.querySelector('.loading-message');
+const loadingProgress = element.querySelector('.loading-progress');
+const loadingPercent = element.querySelector('.loading-percent');
+const emptyPrediction = element.querySelector('.empty-prediction');
 let model;
 try {
-  model = await loadModel();
+  model = await loadModel(fraction => {
+    if (!loading) return;
+    const percent = Math.floor(fraction * 100);
+    loadingProgress.value = percent;
+    loadingPercent.textContent = `${percent}%`;
+    if (percent === 100) loadingMessage.textContent = 'Preparing model…';
+  });
 } catch (error) {
-  element.querySelector('.empty-prediction').textContent = 'Unable to load the model. Reload the page to try again.';
+  if (loading) {
+    loadingMessage.textContent = 'Unable to load the model. Reload to try again.';
+    loadingProgress.hidden = true;
+    loadingPercent.hidden = true;
+  }
+  emptyPrediction.textContent = 'Unable to load the model. Reload to try again.';
   console.error(error);
   throw error;
 }
@@ -17,17 +33,35 @@ const eraser = element.querySelector('.eraser');
 const size = element.querySelector('.size');
 const clear = element.querySelector('.clear');
 const hint = element.querySelector('.canvas-hint');
-const emptyPrediction = element.querySelector('.empty-prediction');
-const classList = element.querySelector('.class-list');
+const classTracks = element.querySelectorAll('.class-track');
+const classCount = element.querySelector('.class-count');
 const status = element.querySelector('.status');
 const results = element.querySelector('.results');
 const classes = model.labels;
 const side = model.side;
-classes.forEach(name => {
-  const item = document.createElement('li');
-  item.textContent = name;
-  classList.append(item);
-});
+if (classTracks.length && classCount) {
+  classCount.textContent = `${classes.length} categories`;
+
+  // Shuffle once and give each row a different part of the vocabulary.
+  const vocabulary = [...classes];
+  for (let i = vocabulary.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [vocabulary[i], vocabulary[j]] = [vocabulary[j], vocabulary[i]];
+  }
+  for (const [index, track] of classTracks.entries()) {
+    const strip = document.createElement('div');
+    strip.className = 'class-strip';
+    for (const word of vocabulary.filter((_, i) => i % classTracks.length === index)) {
+      const item = document.createElement('span');
+      item.textContent = word;
+      strip.append(item);
+    }
+    track.append(strip, strip.cloneNode(true));
+    // Keep the speed consistent regardless of label lengths or screen width.
+    track.style.animationDuration = `${strip.getBoundingClientRect().width / 22}s`;
+  }
+}
+
 const rows = Array.from({length: Math.min(5, classes.length)}, () => {
   const row = document.createElement('div');
   row.className = 'result';
@@ -139,7 +173,7 @@ function modelPixels() {
   reducedCtx.clearRect(0, 0, side, side);
   reducedCtx.drawImage(canvas, left, top, w, h, (side - destW) / 2, (side - destH) / 2, destW, destH);
   const rgba = reducedCtx.getImageData(0, 0, side, side).data;
-  return Array.from({length: side * side}, (_, i) => rgba[i * 4 + 3]);
+  return Uint8Array.from({length: side * side}, (_, i) => rgba[i * 4 + 3]);
 }
 
 function showScores(scores) {
@@ -182,7 +216,7 @@ async function predict() {
   inFlight = true;
   lastRequest = performance.now();
   try {
-    const scores = predictDrawing(pixels, model);
+    const scores = await model.predict(pixels);
     if (generation === currentGeneration) {
       showScores(scores);
       status.textContent = '';
@@ -208,3 +242,8 @@ clear.addEventListener('click', () => {
   status.textContent = '';
   selectTool(false);
 });
+
+if (loading) loading.hidden = true;
+hint.hidden = false;
+emptyPrediction.textContent = 'Predictions appear here.';
+for (const control of [brush, eraser, size, clear]) control.disabled = false;

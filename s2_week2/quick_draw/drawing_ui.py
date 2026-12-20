@@ -5,7 +5,6 @@ import math
 import gradio as gr
 import numpy as np
 
-
 HTML = """
 <main class="drawing-app">
   <header class="app-header">
@@ -32,8 +31,16 @@ HTML = """
       </div>
       <p class="status" role="status"></p>
       <div class="class-section">
-        <h3>Recognizable drawings</h3>
-        <ul class="class-list"></ul>
+        <div class="class-heading">
+          <h3>What can I guess?</h3>
+          <span class="class-count"></span>
+        </div>
+        <div class="class-window" aria-hidden="true" hidden>
+          <div class="class-track"></div>
+          <div class="class-track class-track-reverse"></div>
+          <div class="class-track"></div>
+        </div>
+        <ul class="class-list" hidden></ul>
       </div>
     </section>
   </div>
@@ -90,8 +97,17 @@ CSS = """
 .result.is-top .result-caption, .result.is-top .result-pct { color: #f0d8b9; font-weight: 700; }
 .status { margin: 10px 0 0; font-size: 12px; color: var(--muted); }
 .status:empty { display: none; }
-.class-section { border-top: 1px solid var(--border); margin-top: 18px; padding-top: 14px; }
-.class-section h3 { margin: 0 0 10px; color: var(--ink); font-size: 14px; font-weight: 650; }
+.class-section { border-top: 1px solid var(--border); margin-top: 18px; padding-top: 16px; }
+.class-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+.class-heading h3 { margin: 0; color: var(--ink); font-size: 14px; font-weight: 650; }
+.class-count { color: var(--muted); white-space: nowrap; font-size: 12px; font-variant-numeric: tabular-nums; }
+.class-window { display: flex; flex-direction: column; align-items: flex-start; gap: 7px; overflow: hidden; mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent); }
+.class-track { display: flex; flex: none; width: max-content; animation: moving-words 60s linear infinite; }
+.class-track-reverse { animation-direction: reverse; }
+.class-strip { display: flex; flex: none; align-items: center; gap: 8px; padding-right: 8px; }
+.class-strip span { padding: 5px 10px; border: 1px solid #413d36; border-radius: 20px; white-space: nowrap; color: #cfc6b7; background: #2c2a26; text-transform: capitalize; font-size: 13px; }
+@keyframes moving-words { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.class-window:hover .class-track { animation-play-state: paused; }
 .class-list { display: flex; flex-wrap: wrap; gap: 5px; margin: 0; padding: 0; list-style: none; }
 .class-list li { padding: 3px 8px; border: 1px solid #403e38; border-radius: 5px; color: #c4beb2; font-size: 12px; line-height: 1.45; text-transform: capitalize; background: #272623; }
 @media(max-width: 800px) {
@@ -112,6 +128,8 @@ CSS = """
   .tool { padding: 8px 8px; }
   .brush-size { gap: 5px; min-width: 60px; margin: 0 1px; }
   .size { min-width: 42px; }
+  .class-window { gap: 5px; }
+  .class-strip span { font-size: 11px; padding: 4px 8px; }
 }
 @media(max-width: 350px) {
   .app-header h1 { font-size: 22px; }
@@ -119,7 +137,7 @@ CSS = """
   .brush-size { grid-row: 2; grid-column: 1 / -1; }
   .clear { margin-left: 0; }
 }
-@media(prefers-reduced-motion: reduce) { .bar { transition: none; } }
+@media(prefers-reduced-motion: reduce) { .bar { transition: none; } .class-track { animation: none; } .class-window { overflow-x: auto; mask-image: none; } .class-strip + .class-strip { display: none; } }
 """
 
 JS = """
@@ -132,15 +150,42 @@ const clear = element.querySelector('.clear');
 const hint = element.querySelector('.canvas-hint');
 const emptyPrediction = element.querySelector('.empty-prediction');
 const classList = element.querySelector('.class-list');
+const classWindow = element.querySelector('.class-window');
+const classTracks = element.querySelectorAll('.class-track');
+const classCount = element.querySelector('.class-count');
 const status = element.querySelector('.status');
 const results = element.querySelector('.results');
 const classes = props.classes;
 const side = props.side;
-classes.forEach(name => {
-  const item = document.createElement('li');
-  item.textContent = name;
-  classList.append(item);
-});
+classCount.textContent = `${classes.length} categories`;
+if (classes.length < 30) {
+  classList.hidden = false;
+  for (const name of classes) {
+    const item = document.createElement('li');
+    item.textContent = name;
+    classList.append(item);
+  }
+} else {
+  classWindow.hidden = false;
+  // Shuffle once and give each row a different part of the vocabulary.
+  const vocabulary = [...classes];
+  for (let i = vocabulary.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [vocabulary[i], vocabulary[j]] = [vocabulary[j], vocabulary[i]];
+  }
+  for (const [index, track] of classTracks.entries()) {
+    const strip = document.createElement('div');
+    strip.className = 'class-strip';
+    for (const word of vocabulary.filter((_, i) => i % classTracks.length === index)) {
+      const item = document.createElement('span');
+      item.textContent = word;
+      strip.append(item);
+    }
+    track.append(strip, strip.cloneNode(true));
+    // Keep the speed consistent regardless of label lengths or screen width.
+    track.style.animationDuration = `${strip.getBoundingClientRect().width / 22}s`;
+  }
+}
 const rows = Array.from({length: Math.min(5, classes.length)}, () => {
   const row = document.createElement('div');
   row.className = 'result';
@@ -326,15 +371,21 @@ clear.addEventListener('click', () => {
 
 
 def create_drawing_app(model, class_names, *, brush_size=2.0):
-    """Build a Gradio app around an already-trained dense classifier."""
+    """Build a Gradio app around a trained drawing classifier."""
     if not 1 <= brush_size <= 6:
         raise ValueError("brush_size must be between 1 and 6")
 
     class_names = list(class_names)
-    n_pixels = int(model.input_shape[-1])
-    side = math.isqrt(n_pixels)
-    if side * side != n_pixels:
-        raise ValueError("Expected a flattened square image as the model input")
+    input_shape = tuple(model.input_shape[1:])
+    if len(input_shape) == 1:
+        side = math.isqrt(input_shape[0])
+        if side * side != input_shape[0]:
+            raise ValueError("Expected a flattened square image")
+    elif len(input_shape) == 3 and input_shape[0] == input_shape[1] and input_shape[2] == 1:
+        side = input_shape[0]
+    else:
+        raise ValueError("Expected a flattened or channels-last grayscale image")
+    n_pixels = side * side
     if len(class_names) != model.output_shape[-1]:
         raise ValueError("Class names must match the model's output units")
 
@@ -345,12 +396,14 @@ def create_drawing_app(model, class_names, *, brush_size=2.0):
         image = np.clip(image, 0, 255) / 255.0
         if not image.any():
             return [0.0] * len(class_names)
-        logits = np.asarray(model(image[None, :], training=False))[0]
+        logits = np.asarray(model(image.reshape((1, *input_shape)), training=False))[0]
         probabilities = np.exp(logits - logits.max())
         probabilities /= probabilities.sum()
         return probabilities.tolist()
 
-    with gr.Blocks(title="Guess my drawing", fill_width=True, analytics_enabled=False) as app:
+    with gr.Blocks(
+        title="Guess my drawing", fill_width=True, analytics_enabled=False
+    ) as app:
         gr.HTML(
             html_template=HTML,
             css_template=CSS,

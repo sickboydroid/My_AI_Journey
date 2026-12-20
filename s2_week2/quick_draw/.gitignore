@@ -9,6 +9,7 @@ model_*.keras
 model_*.labels.json
 saved_models/*
 !saved_models/best.labels.json
+!saved_models/model_345_best.labels.json
 
 # Browser weights are available in the standalone project.
 /web_interface/weights.bin

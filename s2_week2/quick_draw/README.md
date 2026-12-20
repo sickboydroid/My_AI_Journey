@@ -1,85 +1,77 @@
 # Quick Draw
 
-A small neural network that guesses what I'm drawing in real time.
+A convolutional neural network that guesses what I'm drawing in real time.
 
 [**Try it in your browser**](https://sickboydroid.github.io/quick-draw/)
 
-![Drawing an apple, a tree and a butterfly with live class predictions](assets/demo.gif)
+![Drawing a triangle with live class predictions](assets/demo.gif)
 
-I built this while learning neural networks with TensorFlow. The idea was to take a simple dense classifier beyond a training notebook and see how it behaves on actual drawings. The canvas accepts mouse and touch input and updates the five most likely classes as the sketch takes shape.
+I built this while learning neural networks with TensorFlow. I started with a dense classifier and have since expanded it to a convolutional network that recognizes all **345 Quick, Draw! categories**. The canvas accepts mouse and touch input and updates the five most likely classes as the sketch takes shape.
 
 ## How it works
 
-- The input is a flattened 64 × 64 grayscale image, with white strokes on a black background.
-- Drawings are cropped, centered, resized, and normalized before inference.
-- The model uses three dense ReLU layers (128, 128, and 64 units), followed by 11 output logits. Softmax converts those logits into class probabilities.
-- Training uses Adam, sparse categorical cross-entropy, L2 regularization, and early stopping.
-- The browser demo uses the same trained weights, exported as a small binary file. Matrix multiplication, ReLU and softmax are implemented in JavaScript, so the demo runs locally in the browser without a model server.
-
-The included trained model recognizes **apple, butterfly, car, clock, elephant, flower, guitar, octopus, sailboat, snowman, and tree**. Other objects can produce unexpected guesses, and even familiar classes can be confused when a drawing is unusual. A car being mistaken for an elephant in the recording shows there is still plenty to explore.
+- Drawings are cropped, centered, resized to 64 × 64 grayscale images, and normalized before inference.
+- The CNN uses four convolutional layers (32, 64, 128, and 128 filters), each followed by max pooling, then a 256-unit dense layer and 345 output logits. Softmax converts the logits into probabilities.
+- The included training notebook uses Adam, sparse categorical cross-entropy, dropout and staged training with a held-out test batch.
+- The browser demo runs the exported `model_345_best.keras` checkpoint in a dedicated worker using TensorFlow.js and WebAssembly, with a JavaScript CPU fallback. Inference takes place on the user's device.
 
 ## Getting started
 
-The pretrained model and browser weights are available from the [standalone Quick Draw repository](https://github.com/sickboydroid/quick-draw). This course repository keeps the binary files local.
-
-From the repository root:
+The course checkout keeps the model binaries and dataset files local. For a fresh checkout, download the best checkpoint and matching browser weights from the [standalone project](https://github.com/sickboydroid/quick-draw).
 
 ```bash
-cd s2_week2/quick_draw
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-
-# Download the model matching saved_models/best.labels.json.
 mkdir -p saved_models
-curl -fL https://raw.githubusercontent.com/sickboydroid/quick-draw/2d9f18dff12cbeecae4382d731be104e630acc38/saved_models/best.keras \
-  -o saved_models/best.keras
-
-# Download the weights matching web_interface/model.json.
-curl -fL https://raw.githubusercontent.com/sickboydroid/quick-draw/2d9f18dff12cbeecae4382d731be104e630acc38/web_interface/weights.bin \
-  -o web_interface/weights.bin
-
-python load_saved_model.py
+curl -fL https://raw.githubusercontent.com/sickboydroid/quick-draw/1dc2d902363ab5fc4e2d91e24dce199d9cf5540e/saved_models/model_345_best.keras -o saved_models/model_345_best.keras
+curl -fL https://raw.githubusercontent.com/sickboydroid/quick-draw/1dc2d902363ab5fc4e2d91e24dce199d9cf5540e/web_interface/weights.bin -o web_interface/weights.bin
 ```
 
-Open the local Gradio link printed in the terminal. To run the static browser demo locally instead, use `python -m http.server 8000 --directory web_interface` and open `http://localhost:8000`.
+To run the browser interface, use `python -m http.server 8000 --directory web_interface` and open `http://localhost:8000`.
+
+For the local Gradio interface, install the Python dependencies and run `python load_saved_model.py`. You can also pass a different checkpoint path. Keep the matching `.labels.json` file beside it.
 
 ## Dataset and training
 
-The data comes from Google's [Quick, Draw! dataset](https://github.com/googlecreativelab/quickdraw-dataset). I selected 30 familiar categories and rasterized their original simplified stroke coordinates at 64 × 64. The complete subset contains 4,627,848 drawings and occupies about 19 GB as NumPy arrays.
+The data comes from Google's [Quick, Draw! dataset](https://github.com/googlecreativelab/quickdraw-dataset). All 345 categories are rasterized from their original simplified stroke coordinates at 64 × 64. The default subset contains 10,000 drawings per category (3,450,000 drawings, about 14.1 GB as NumPy arrays).
 
-To reproduce the dataset:
+To download the dataset and train a model, install the Python dependencies from the project directory:
 
 ```bash
-python download_data.py
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python download/download_data.py
 ```
 
-For a smaller experiment, download a limited number of drawings for each of the 30 categories:
+For a smaller experiment, select categories and limit the number of drawings:
 
 ```bash
-python download_data.py --limit 5000
+python download/download_data.py --classes apple butterfly tree --limit 5000
 ```
 
-Individual categories can also be selected with `--classes`, for example `--classes apple butterfly tree`. The script writes one `.npy` file per category to `Data/`. See [the data format and category counts](Data/README.md).
+The script writes one `.npy` file per category to `Data/`. See [the data format](download/README.md) and [all available categories](download/categories.txt).
 
-Open `guess_me.ipynb` for the training experiment. It samples from the available data and selects the 11 target categories. Save the trained model and its label order as JSON before exporting it. To export your own trained model to the web demo, run:
+Open `guess_me_convo.ipynb` for CNN training and evaluation. The notebook streams new batches of drawings from the memory-mapped files, keeps class IDs fixed, and saves stage checkpoints with their label mappings. It can also be run using `ipython guess_me_convo.ipynb` from the project directory. The original dense model experiment remains in `guess_me.ipynb`. The `guess_me_convo_saved.ipynb` notebook resumes training from the best checkpoint. Open `category_accuracy.ipynb` to measure and rank accuracy on 500 randomly sampled drawings per category.
+
+To export a newly trained CNN to the browser demo:
 
 ```bash
-python export_model.py --model model_11_final.keras --labels model_11_final.labels.json
+python web_interface/export_model.py --model saved_models/model_345_best.keras --labels saved_models/model_345_best.labels.json
 ```
 
 ## Project structure
 
 ```text
 quick-draw/
-├── guess_me.ipynb         # Training and evaluation
-├── data_loader.py         # Memory-efficient sampling and normalization
-├── download_data.py       # Download and rasterize original stroke data
-├── drawing_ui.py          # Gradio drawing interface
-├── load_saved_model.py    # Run the included trained model
-├── export_model.py        # Export model weights for browser inference
-├── saved_models/          # Pretrained model and its label mapping
-├── web_interface/         # Static browser implementation
+├── guess_me_convo.ipynb   # CNN training and evaluation
+├── guess_me.ipynb         # Original dense classifier
+├── guess_me_convo_saved.ipynb # Resume CNN training
+├── category_accuracy.ipynb # Evaluate each category
+├── saved_models/          # Best Keras checkpoint and labels
+├── download/              # Dataset downloader and category list
+├── web_interface/         # Browser demo, weights and model exporter
+├── drawing_ui.py          # Local Gradio interface
+├── load_saved_model.py    # Run a checkpoint in Gradio
+├── requirements.txt      # Dataset and notebook dependencies
 └── assets/                # Demo recording
 ```
 

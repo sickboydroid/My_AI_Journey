@@ -6,7 +6,7 @@ import operator
 import numpy as np
 
 
-def load_data(max_samples_per_class, data_dir=None, seed=42, *, dtype=np.float32):
+def load_data(max_samples_per_class, data_dir=None, seed=42, *, dtype=np.float32, classes=None):
     """Return shuffled images, integer labels and the class-name mapping.
 
     Images are flattened and normalized to [0, 1]. The output array is allocated
@@ -22,6 +22,11 @@ def load_data(max_samples_per_class, data_dir=None, seed=42, *, dtype=np.float32
 
     data_dir = Path(data_dir) if data_dir is not None else Path(__file__).parent / "Data"
     files = sorted(data_dir.glob("*.npy"))
+    if classes is not None:
+        requested = set(classes)
+        files = [file for file in files if file.stem in requested]
+        if {file.stem for file in files} != requested:
+            raise FileNotFoundError("Some requested categories are missing from the dataset")
     if not files:
         raise FileNotFoundError(f"No .npy files found in {data_dir}")
 
