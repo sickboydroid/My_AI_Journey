@@ -11,7 +11,6 @@ import tensorflow as tf
 from tensorflow.keras import Sequential
 from tensorflow.keras.layers import Conv2D, Dense, Dropout, Flatten, Input, MaxPooling2D
 
-
 ROOT = Path(__file__).resolve().parent
 HOLDOUT = 100
 BATCH_SIZE = 64
@@ -51,16 +50,16 @@ def make_dataset(files, start, count, rng, shuffle=False):
             rng.shuffle(class_ids)
 
         for offset in range(0, len(files), group_size):
-            group = class_ids[offset:offset + group_size]
+            group = class_ids[offset : offset + group_size]
             X = np.empty((len(group) * count, 64, 64, 1), dtype=np.uint8)
             y = np.repeat(group, count)
             for index, class_id in enumerate(group):
-                data = np.load(files[class_id], mmap_mode="r")[start:start + count]
-                X[index * count:(index + 1) * count] = data.reshape(count, 64, 64, 1)
+                data = np.load(files[class_id], mmap_mode="r")[start : start + count]
+                X[index * count : (index + 1) * count] = data.reshape(count, 64, 64, 1)
 
             order = rng.permutation(len(y)) if shuffle else np.arange(len(y))
             for index in range(0, len(y), BATCH_SIZE):
-                selected = order[index:index + BATCH_SIZE]
+                selected = order[index : index + BATCH_SIZE]
                 yield X[selected].astype(np.float32) / 255.0, y[selected]
 
     steps = sum(
@@ -82,13 +81,17 @@ def build_model(num_categories):
     filters = (32, 64, 64) if compact else (32, 64, 128, 128)
     layers = [Input(shape=(64, 64, 1))]
     for count in filters:
-        layers.extend([Conv2D(count, 3, padding="same", activation="relu"), MaxPooling2D(2)])
-    layers.extend([
-        Flatten(),
-        Dense(128 if compact else 256, activation="relu"),
-        Dropout(0.3 if compact else 0.5),
-        Dense(num_categories),
-    ])
+        layers.extend(
+            [Conv2D(count, 3, padding="same", activation="relu"), MaxPooling2D(2)]
+        )
+    layers.extend(
+        [
+            Flatten(),
+            Dense(128 if compact else 256, activation="relu"),
+            Dropout(0.3 if compact else 0.5),
+            Dense(num_categories),
+        ]
+    )
     model = Sequential(layers, name=f"quick_draw_{num_categories}")
     model.compile(
         optimizer="adam",
@@ -113,7 +116,9 @@ class SaveBest(tf.keras.callbacks.Callback):
         temporary = self.path.with_suffix(".tmp.keras")
         try:
             self.model.save(temporary)
-            self.path.with_suffix(".labels.json").write_text(json.dumps(self.mapping, indent=2) + "\n")
+            self.path.with_suffix(".labels.json").write_text(
+                json.dumps(self.mapping, indent=2) + "\n"
+            )
             temporary.replace(self.path)
         finally:
             temporary.unlink(missing_ok=True)
@@ -125,7 +130,10 @@ class SaveBest(tf.keras.callbacks.Callback):
 def wait_for_next_stage(seconds=10):
     if not sys.stdin.isatty():
         return True
-    print(f"Next stage in {seconds}s. Enter n to stop, or press Enter to continue.", flush=True)
+    print(
+        f"Next stage in {seconds}s. Enter n to stop, or press Enter to continue.",
+        flush=True,
+    )
     ready, _, _ = select.select([sys.stdin], [], [], seconds)
     return not ready or sys.stdin.readline().strip().lower() != "n"
 
@@ -150,15 +158,21 @@ def train(num_categories=200, samples_per_class=250, epochs_per_stage=15):
     if best_path.exists():
         saved_mapping = json.loads(best_path.with_suffix(".labels.json").read_text())
         if saved_mapping != mapping:
-            raise ValueError("Saved checkpoint labels do not match the selected categories.")
+            raise ValueError(
+                "Saved checkpoint labels do not match the selected categories."
+            )
         model = tf.keras.models.load_model(best_path)
         best_accuracy = model.evaluate(validation_data, verbose=0)[1]
-        print(f"Continuing from {best_path.name} at {best_accuracy:.2%} validation accuracy")
+        print(
+            f"Continuing from {best_path.name} at {best_accuracy:.2%} validation accuracy"
+        )
     else:
         model = build_model(num_categories)
 
     model.summary()
-    print(f"{num_categories} categories, {min_count - train_start:,} training drawings each")
+    print(
+        f"{num_categories} categories, {min_count - train_start:,} training drawings each"
+    )
     save_best = SaveBest(best_path, mapping, best_accuracy)
 
     for start in range(train_start, min_count, samples_per_class):
@@ -192,8 +206,17 @@ def train(num_categories=200, samples_per_class=250, epochs_per_stage=15):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--categories", type=int, default=200, help="Number of categories")
-    parser.add_argument("--samples", type=int, default=250, help="New drawings per category in each stage")
-    parser.add_argument("--epochs", type=int, default=15, help="Maximum epochs per stage")
+    parser.add_argument(
+        "--categories", type=int, default=200, help="Number of categories"
+    )
+    parser.add_argument(
+        "--samples",
+        type=int,
+        default=250,
+        help="New drawings per category in each stage",
+    )
+    parser.add_argument(
+        "--epochs", type=int, default=15, help="Maximum epochs per stage"
+    )
     args = parser.parse_args()
     train(args.categories, args.samples, args.epochs)
