@@ -16,6 +16,7 @@ Key features:
 from __future__ import annotations
 
 import argparse
+import csv
 import gc
 import hashlib
 import json
@@ -37,7 +38,6 @@ from tensorflow.keras.layers import (
     MaxPooling2D,
     ReLU,
 )
-from tensorflow.keras.regularizers import L2
 
 ROOT = Path(__file__).resolve().parent
 CATEGORIES_FILE = ROOT / "categories_200.json"
@@ -56,11 +56,25 @@ TRAIN_START = TEST_PER_CLASS + VAL_PER_CLASS
 
 DEFAULT_PER_CLASS = 250  # 200 * 250 = 50,000 uint8 images (~200 MB RAM)
 DEFAULT_BATCH_SIZE = 64
-DEFAULT_EPOCHS_PER_CHUNK = 6
+DEFAULT_EPOCHS_PER_CHUNK = 2
 DEFAULT_PATIENCE = 3
 DEFAULT_LR = 1e-3
+DEFAULT_WEIGHT_DECAY = 1e-4
 DEFAULT_LABEL_SMOOTHING = 0.05
 DEFAULT_AUGMENT_SHIFT = 2
+WARMUP_CHUNKS = 2
+CV_HISTORY_FIELDS = (
+    "chunk",
+    "epoch",
+    "lr",
+    "train_loss",
+    "train_acc",
+    "train_top5",
+    "val_loss",
+    "val_acc",
+    "val_top5",
+    "is_best",
+)
 
 
 def _install_numpy1_keras_compat() -> None:
@@ -175,15 +189,18 @@ def load_balanced_chunk(
     return X, y
 
 
-def _augment_shift(images: tf.Tensor, max_shift: int) -> tf.Tensor:
-    """Apply small random translations with zero-padding (safe for centered sketches)."""
-    if max_shift <= 0:
-        return images
-    padded = tf.pad(
-        images, [[0, 0], [max_shift, max_shift], [max_shift, max_shift], [0, 0]]
-    )
-    batch_size = tf.shape(images)[0]
-    return tf.image.random_crop(padded, [batch_size, IMAGE_SIDE, IMAGE_SIDE, 1])
+def _augment_sketch(images: tf.Tensor, max_shift: int) -> tf.Tensor:
+    """Apply safe sketch augmentations: small shift and stroke-intensity jitter."""
+    x = images
+    if max_shift > 0:
+        padded = tf.pad(
+            x, [[0, 0], [max_shift, max_shift], [max_shift, max_shift], [0, 0]]
+        )
+        batch_size = tf.shape(x)[0]
+        x = tf.image.random_crop(padded, [batch_size, IMAGE_SIDE, IMAGE_SIDE, 1])
+    # Simulate slightly lighter/heavier strokes without changing sketch geometry.
+    gain = tf.random.uniform([tf.shape(x)[0], 1, 1, 1], 0.85, 1.15, dtype=tf.float32)
+    return tf.clip_by_value(x * gain, 0.0, 1.0)
 
 
 def make_dataset(
@@ -193,6 +210,7 @@ def make_dataset(
     shuffle: bool,
     rng: np.random.Generator,
     augment_shift: int = 0,
+    augment: bool = False,
 ) -> tf.data.Dataset:
     """Stream uint8 images in shuffled balanced batches, scaling to float32 per batch."""
     n = len(y_i32)
@@ -213,77 +231,112 @@ def make_dataset(
 
     def preprocess(images: tf.Tensor, labels: tf.Tensor):
         x = tf.cast(images, tf.float32) * (1.0 / 255.0)
-        if augment_shift > 0:
-            x = _augment_shift(x, augment_shift)
+        if augment:
+            x = _augment_sketch(x, augment_shift)
         y_onehot = tf.one_hot(labels, EXPECTED_CATEGORIES, dtype=tf.float32)
         return x, y_onehot
 
     steps = (n + batch_size - 1) // batch_size
-    return (
+    ds = (
         ds.map(preprocess, num_parallel_calls=tf.data.AUTOTUNE)
         .apply(tf.data.experimental.assert_cardinality(steps))
         .prefetch(tf.data.AUTOTUNE)
     )
+    if shuffle:
+        opts = tf.data.Options()
+        opts.experimental_deterministic = False
+        ds = ds.with_options(opts)
+    return ds
+
+
+def scheduled_learning_rate(
+    start_pos: int, chunk_index: int, min_count: int, base_lr: float
+) -> float:
+    """Linear warmup over the first chunks, then cosine decay across the pass."""
+    if chunk_index < WARMUP_CHUNKS:
+        fraction = (chunk_index + 1) / WARMUP_CHUNKS
+        return float(base_lr * (0.2 + 0.8 * fraction))
+    progress = (start_pos - TRAIN_START) / max(1, min_count - TRAIN_START)
+    progress = min(max(progress, 0.0), 1.0)
+    min_lr = base_lr * 0.05
+    return float(min_lr + 0.5 * (base_lr - min_lr) * (1.0 + np.cos(np.pi * progress)))
+
+
+def append_cv_history(csv_path: Path, row: dict) -> None:
+    write_header = not csv_path.is_file()
+    with csv_path.open("a", newline="", encoding="utf-8") as handle:
+        writer = csv.DictWriter(handle, fieldnames=CV_HISTORY_FIELDS)
+        if write_header:
+            writer.writeheader()
+        writer.writerow(row)
 
 
 def build_training_model(learning_rate: float = DEFAULT_LR) -> Sequential:
     """Compact VGG-style CNN with BatchNorm that folds cleanly for the browser UI.
 
     Spatial progression: 64 -> 32 -> 16 -> 8 -> 4 -> 2 -> Flatten(1024) -> Dense(384) -> Dense(200)
-    After BN folding: ~1.35M params (~2.7 MB int16 weights.i16.bin in the browser).
+    Uses AdamW (decoupled weight decay + global gradient clipping), label smoothing,
+    and Top-1 / Top-5 metrics matching the browser UI.
+    After BN folding: ~1.37M params (~2.6 MB int16 weights.i16.bin in the browser).
     """
-    reg = L2(1e-4)
     model = Sequential(
         [
             Input(shape=(IMAGE_SIDE, IMAGE_SIDE, 1), name="sketch"),
             # Stage 1: 64x64 -> 32x32
-            Conv2D(32, 3, padding="same", use_bias=False, kernel_initializer="he_normal", kernel_regularizer=reg),
+            Conv2D(32, 3, padding="same", use_bias=False, kernel_initializer="he_normal"),
             BatchNormalization(),
             ReLU(),
             MaxPooling2D(2),
             # Stage 2: 32x32 -> 16x16
-            Conv2D(64, 3, padding="same", use_bias=False, kernel_initializer="he_normal", kernel_regularizer=reg),
+            Conv2D(64, 3, padding="same", use_bias=False, kernel_initializer="he_normal"),
             BatchNormalization(),
             ReLU(),
             MaxPooling2D(2),
             # Stage 3: 16x16 -> 8x8 (stacked 3x3 for larger receptive field)
-            Conv2D(96, 3, padding="same", use_bias=False, kernel_initializer="he_normal", kernel_regularizer=reg),
+            Conv2D(96, 3, padding="same", use_bias=False, kernel_initializer="he_normal"),
             BatchNormalization(),
             ReLU(),
-            Conv2D(96, 3, padding="same", use_bias=False, kernel_initializer="he_normal", kernel_regularizer=reg),
+            Conv2D(96, 3, padding="same", use_bias=False, kernel_initializer="he_normal"),
             BatchNormalization(),
             ReLU(),
             MaxPooling2D(2),
             # Stage 4: 8x8 -> 4x4
-            Conv2D(160, 3, padding="same", use_bias=False, kernel_initializer="he_normal", kernel_regularizer=reg),
+            Conv2D(160, 3, padding="same", use_bias=False, kernel_initializer="he_normal"),
             BatchNormalization(),
             ReLU(),
-            Conv2D(160, 3, padding="same", use_bias=False, kernel_initializer="he_normal", kernel_regularizer=reg),
+            Conv2D(160, 3, padding="same", use_bias=False, kernel_initializer="he_normal"),
             BatchNormalization(),
             ReLU(),
             MaxPooling2D(2),
             # Stage 5: 4x4 -> 2x2
-            Conv2D(256, 3, padding="same", use_bias=False, kernel_initializer="he_normal", kernel_regularizer=reg),
+            Conv2D(256, 3, padding="same", use_bias=False, kernel_initializer="he_normal"),
             BatchNormalization(),
             ReLU(),
             MaxPooling2D(2),
             # Compact spatial head: preserves quadrant layout (2x2x256 = 1024)
             Flatten(),
             Dropout(0.35),
-            Dense(384, use_bias=False, kernel_initializer="he_normal", kernel_regularizer=reg),
+            Dense(384, use_bias=False, kernel_initializer="he_normal"),
             BatchNormalization(),
             ReLU(),
             Dropout(0.35),
-            Dense(EXPECTED_CATEGORIES, activation="linear", kernel_regularizer=reg, name="logits"),
+            Dense(EXPECTED_CATEGORIES, activation="linear", name="logits"),
         ],
         name="quick_draw_200_v2",
     )
     model.compile(
-        optimizer=tf.keras.optimizers.Adam(learning_rate=learning_rate),
+        optimizer=tf.keras.optimizers.AdamW(
+            learning_rate=learning_rate,
+            weight_decay=DEFAULT_WEIGHT_DECAY,
+            global_clipnorm=1.0,
+        ),
         loss=tf.keras.losses.CategoricalCrossentropy(
             from_logits=True, label_smoothing=DEFAULT_LABEL_SMOOTHING
         ),
-        metrics=[tf.keras.metrics.CategoricalAccuracy(name="accuracy")],
+        metrics=[
+            tf.keras.metrics.CategoricalAccuracy(name="accuracy"),
+            tf.keras.metrics.TopKCategoricalAccuracy(k=5, name="top5"),
+        ],
     )
     return model
 
@@ -463,6 +516,7 @@ def train(args: argparse.Namespace) -> None:
     best_model_path = output_dir / "best_200.keras"
     best_labels_path = output_dir / "best_200.labels.json"
     state_path = output_dir / "training_state.json"
+    cv_history_path = output_dir / "cv_history.csv"
 
     chunk_mb = estimate_ram_mb(args.per_class)
     val_mb = estimate_ram_mb(VAL_PER_CLASS)
@@ -485,9 +539,12 @@ def train(args: argparse.Namespace) -> None:
 
     # Restore state if resuming a prior run.
     state = {
+        "schema": 2,
         "categories_sha256": digest,
         "next_start": TRAIN_START,
         "best_val_accuracy": -1.0,
+        "best_val_top5": -1.0,
+        "best_val_chunk": 0,
         "chunks_completed": 0,
         "per_class": args.per_class,
     }
@@ -502,10 +559,13 @@ def train(args: argparse.Namespace) -> None:
         model = tf.keras.models.load_model(train_model_path)
         print(
             f"Resuming from chunk start={state['next_start']:,} "
-            f"(best val acc: {state['best_val_accuracy']:.2%}, "
+            f"(best CV top-1: {state['best_val_accuracy']:.2%}, "
+            f"top-5: {state['best_val_top5']:.2%}, "
             f"chunks done: {state['chunks_completed']})"
         )
     else:
+        if args.fresh and cv_history_path.is_file():
+            cv_history_path.unlink()
         model = build_training_model(args.lr)
         save_json(best_labels_path, categories)
 
@@ -513,24 +573,72 @@ def train(args: argparse.Namespace) -> None:
         print("All training chunks have been completed! Wrapping back to the start for another pass.")
         state["next_start"] = TRAIN_START
 
-    # Preload validation set once in compact uint8 (~78 MB) for fast end-of-epoch eval.
+    # Preload held-out cross-validation set once in compact uint8 (~78 MB).
     X_val, y_val = load_balanced_chunk(files, TEST_PER_CLASS, VAL_PER_CLASS)
     val_ds = make_dataset(X_val, y_val, args.batch_size, shuffle=False, rng=rng)
+    val_total = len(y_val)
 
     start_pos = int(state["next_start"])
     chunks_run = 0
     max_chunks = args.max_chunks
+    active_chunk = 0
+    active_lr = args.lr
 
-    class SaveBestFolded(tf.keras.callbacks.Callback):
+    class CrossValReporter(tf.keras.callbacks.Callback):
+        """Log a clear cross-validation report every epoch and save the best folded model."""
+
         def on_epoch_end(self, epoch, logs=None):
-            val_acc = float(logs["val_accuracy"])
-            if val_acc > state["best_val_accuracy"]:
+            logs = logs or {}
+            train_loss = float(logs.get("loss", float("nan")))
+            train_acc = float(logs.get("accuracy", float("nan")))
+            train_top5 = float(logs.get("top5", float("nan")))
+            val_loss = float(logs.get("val_loss", float("nan")))
+            val_acc = float(logs.get("val_accuracy", float("nan")))
+            val_top5 = float(logs.get("val_top5", float("nan")))
+
+            prev_best = state["best_val_accuracy"]
+            is_best = val_acc > prev_best
+            delta_str = (
+                f"NEW BEST (+{(val_acc - max(0.0, prev_best)) * 100:.2f} pts)"
+                if is_best
+                else f"{(val_acc - prev_best) * 100:+.2f} pts vs best"
+            )
+            if is_best:
                 folded = export_folded_inference_model(self.model, verify=True)
                 save_json(best_labels_path, categories)
                 atomic_save_model(folded, best_model_path)
                 state["best_val_accuracy"] = val_acc
-                print(f"\nSaved new best browser-ready model: val_accuracy = {val_acc:.2%}")
+                state["best_val_top5"] = val_top5
+                state["best_val_chunk"] = active_chunk
+                save_json(state_path, state)
                 del folded
+
+            append_cv_history(
+                cv_history_path,
+                {
+                    "chunk": active_chunk,
+                    "epoch": epoch + 1,
+                    "lr": f"{active_lr:.6e}",
+                    "train_loss": f"{train_loss:.5f}",
+                    "train_acc": f"{train_acc:.5f}",
+                    "train_top5": f"{train_top5:.5f}",
+                    "val_loss": f"{val_loss:.5f}",
+                    "val_acc": f"{val_acc:.5f}",
+                    "val_top5": f"{val_top5:.5f}",
+                    "is_best": int(is_best),
+                },
+            )
+
+            print(
+                f"\n--- Cross-Validation | Chunk {active_chunk} Epoch {epoch + 1}/{args.epochs} "
+                f"(held-out val: {val_total:,} drawings) ---\n"
+                f"  Train : loss={train_loss:.4f} | top1={train_acc:.2%} | top5={train_top5:.2%}\n"
+                f"  Val   : loss={val_loss:.4f} | top1={val_acc:.2%} | top5={val_top5:.2%}\n"
+                f"  Gap   : loss={train_loss - val_loss:+.4f} | top1={(train_acc - val_acc) * 100:+.2f} pts\n"
+                f"  Best  : top1={state['best_val_accuracy']:.2%} ({delta_str}) | "
+                f"top5={state['best_val_top5']:.2%} (chunk {state['best_val_chunk']})"
+                + (f"\n  Saved : {best_model_path.name}" if is_best else "")
+            )
 
     try:
         while start_pos < min_count:
@@ -543,16 +651,16 @@ def train(args: argparse.Namespace) -> None:
                 # Skip tiny trailing remainder to keep chunks balanced.
                 break
 
-            # Gentle cosine decay across the full dataset pass.
-            progress = (start_pos - TRAIN_START) / max(1, min_count - TRAIN_START)
-            min_lr = args.lr * 0.05
-            lr = min_lr + 0.5 * (args.lr - min_lr) * (1.0 + np.cos(np.pi * progress))
-            model.optimizer.learning_rate.assign(float(lr))
+            active_chunk = state["chunks_completed"] + 1
+            active_lr = scheduled_learning_rate(
+                start_pos, state["chunks_completed"], min_count, args.lr
+            )
+            model.optimizer.learning_rate.assign(active_lr)
 
             print(
-                f"\n=== Chunk {state['chunks_completed'] + 1} | "
+                f"\n=== Chunk {active_chunk} | "
                 f"drawings [{start_pos:,}:{start_pos + count:,}] x 200 classes "
-                f"({count * 200:,} samples, lr={lr:.2e}) ==="
+                f"({count * 200:,} samples, lr={active_lr:.2e}) ==="
             )
             t0 = time.perf_counter()
             X_train, y_train = load_balanced_chunk(files, start_pos, count)
@@ -563,6 +671,7 @@ def train(args: argparse.Namespace) -> None:
                 shuffle=True,
                 rng=rng,
                 augment_shift=args.shift,
+                augment=True,
             )
             print(f"Loaded balanced chunk in {time.perf_counter() - t0:.1f}s")
 
@@ -572,7 +681,7 @@ def train(args: argparse.Namespace) -> None:
                 validation_data=val_ds,
                 shuffle=False,
                 callbacks=[
-                    SaveBestFolded(),
+                    CrossValReporter(),
                     tf.keras.callbacks.EarlyStopping(
                         monitor="val_accuracy",
                         mode="max",
@@ -605,13 +714,20 @@ def train(args: argparse.Namespace) -> None:
         best_model = tf.keras.models.load_model(best_model_path, compile=False)
         best_model.compile(
             loss=tf.keras.losses.CategoricalCrossentropy(from_logits=True),
-            metrics=[tf.keras.metrics.CategoricalAccuracy(name="accuracy")],
+            metrics=[
+                tf.keras.metrics.CategoricalAccuracy(name="accuracy"),
+                tf.keras.metrics.TopKCategoricalAccuracy(k=5, name="top5"),
+            ],
         )
-        _, test_acc = best_model.evaluate(test_ds, verbose=1)
-        print(f"Best val accuracy:  {state['best_val_accuracy']:.2%}")
-        print(f"Test accuracy:      {test_acc:.2%}")
-        print(f"Best model path:    {best_model_path}")
-        print(f"Labels path:        {best_labels_path}")
+        _, test_acc, test_top5 = best_model.evaluate(test_ds, verbose=1)
+        print(
+            f"\n=== Final Summary ===\n"
+            f"  Best CV (val) : top1={state['best_val_accuracy']:.2%} | top5={state['best_val_top5']:.2%} (chunk {state['best_val_chunk']})\n"
+            f"  Test (heldout): top1={test_acc:.2%} | top5={test_top5:.2%}\n"
+            f"  CV history    : {cv_history_path}\n"
+            f"  Best model    : {best_model_path}\n"
+            f"  Labels        : {best_labels_path}"
+        )
         print(
             "\nTo export this model alone for testing:\n"
             f"  python web_interface/export_model.py --model {best_model_path} "
@@ -633,7 +749,7 @@ def parse_args() -> argparse.Namespace:
         "--epochs",
         type=int,
         default=DEFAULT_EPOCHS_PER_CHUNK,
-        help="Max epochs per chunk before advancing to the next chunk (default: 6).",
+        help="Max epochs per chunk before advancing to the next chunk (default: 2).",
     )
     parser.add_argument(
         "--batch-size",

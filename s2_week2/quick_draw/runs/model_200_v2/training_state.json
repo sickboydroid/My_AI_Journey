@@ -1,0 +1,10 @@
+{
+  "schema": 2,
+  "categories_sha256": "27753c80e603c4877bf7ba8dfbea3f36b0fd3d40339871cd310b8e8b0844260e",
+  "next_start": 9950,
+  "best_val_accuracy": 0.8139500021934509,
+  "best_val_top5": 0.9426000118255615,
+  "best_val_chunk": 38,
+  "chunks_completed": 39,
+  "per_class": 250
+}
