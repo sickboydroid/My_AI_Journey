@@ -1,33 +1,14 @@
 # My AI Journey
 
-My personal log for the Machine Learning Specialization. I use Python notebooks to work through the math and try out the algorithms myself.
+Personal timeline for the Machine Learning Specialization.
 
-## Data and model setup
+## Timeline
 
-The notebooks are stored here. The large MNIST and Quick Draw datasets and Quick Draw model binaries are kept locally to keep the repository small.
-
-### MNIST digit classification
-
-From the repository root, download the original Keras MNIST archive used by the notebooks:
-
-```bash
-mkdir -p s2_week1/projects/digit_recognizer/data
-curl -fL https://storage.googleapis.com/tensorflow/tf-keras-datasets/mnist.npz \
-  -o s2_week1/projects/digit_recognizer/data/mnist.npz
-```
-
-### Quick Draw
-
-The [standalone project](https://github.com/sickboydroid/quick-draw) includes the trained model and a [live browser demo](https://sickboydroid.github.io/quick-draw/). See [the Quick Draw README](s2_week2/quick_draw/README.md) for the exact model downloads, Python dependencies and 64 × 64 dataset preparation commands.
-
-## Learning log
-
-### 12 December 2026
-
-Been learning ML for like a week now. Finished linear regression and half of logistic regression
-
-Today I downloaded and refined my branches semester results and predicted following plot using logistic regression
-
-![Logistic Regression](assets/marks.png)
-
-It was kinda of cool
+- **Dec 7, 2026** — Linear regression from scratch & gradient descent
+- **Dec 12, 2026** — Logistic regression & semester results predictor
+- **Dec 15, 2026** — MNIST digit recognizer from scratch
+- **Dec 19, 2026** — Neural networks, TensorFlow & Quick Draw CNN
+- **Dec 20, 2026** — Model evaluation, bias/variance & Quick Draw web demo
+- **Dec 23, 2026** — Decision trees from scratch & Titanic notebook
+- **Dec 25, 2026** — 200-category Quick Draw model (81.4% top-1, 94.3% top-5)
+- **Dec 27, 2026** — K-means clustering & vectorized image color compressor
