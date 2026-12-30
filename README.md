@@ -12,3 +12,6 @@ Personal timeline for the Machine Learning Specialization.
 - **Dec 23, 2026** — Decision trees from scratch & Titanic notebook
 - **Dec 25, 2026** — 200-category Quick Draw model (81.4% top-1, 94.3% top-5)
 - **Dec 27, 2026** — K-means clustering & vectorized image color compressor
+- **Dec 28–29, 2026** — Audio vocal separation & transcription (`Demucs` + `Whisper`)
+- **Dec 30, 2026** — Random forest from scratch (heart dataset), normal distribution & CLT simulation, K-means image compressor practice
+- **Dec 31, 2026** — Frozen-weight input optimization (feature visualization) on MLP & CNN ([notes](s3_week1/input_optimization_notes.md))
