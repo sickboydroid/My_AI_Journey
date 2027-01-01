@@ -15,3 +15,4 @@ Personal timeline for the Machine Learning Specialization.
 - **Dec 28–29, 2026** — Audio vocal separation & transcription (`Demucs` + `Whisper`)
 - **Dec 30, 2026** — Random forest from scratch (heart dataset), normal distribution & CLT simulation, K-means image compressor practice
 - **Dec 31, 2026** — Frozen-weight input optimization (feature visualization) on MLP & CNN ([notes](s3_week1/input_optimization_notes.md))
+- **Jan 1, 2027** — RL foundations: custom 3×4 warehouse MDP with Q-tables & policy extraction (`s3_week3/warehouse.ipynb`), and Gymnasium exploration on `FrozenLake-v1`, `CartPole-v1` (hand-coded pilot: 159.7 mean vs 21.46 random), & `MountainCar-v0` (`s3_week3/gym.ipynb`)
